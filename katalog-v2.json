@@ -32,7 +32,28 @@
         "gameface",
         "modsListApi"
       ],
-      "images": [],
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/chone01/tp-mods/main/mody/tp-garaz/obrazky/01.webp?v=730e7eaf",
+          "cs": "Úprava rozmístění prvků garáže s vodicími čarami",
+          "en": "Editing the garage layout with guide lines"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/chone01/tp-mods/main/mody/tp-garaz/obrazky/02.webp?v=8be56a77",
+          "cs": "Upravená garáž bez Wot Plus, dnů prémia a Prémiového obchodu",
+          "en": "Customized garage without WoT Plus, premium days and Premium Shop"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/chone01/tp-mods/main/mody/tp-garaz/obrazky/03.webp?v=7e2fe946",
+          "cs": "Výběr prvků, které se ukazují v horní liště",
+          "en": "Choosing which top bar elements are shown"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/chone01/tp-mods/main/mody/tp-garaz/obrazky/04.webp?v=1fbebefb",
+          "cs": "Záložka Rozložení",
+          "en": "The Layout tab"
+        }
+      ],
       "changes": [
         {
           "version": "0.1.3",
@@ -70,7 +91,23 @@
         "gameface",
         "modsListApi"
       ],
-      "images": [],
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/chone01/tp-mods/main/mody/tp-mod-menu/obrazky/01.webp?v=f4da1685",
+          "cs": "Nastavení menu, styl Oddělené desky",
+          "en": "Menu settings, separate panels style"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/chone01/tp-mods/main/mody/tp-mod-menu/obrazky/02.webp?v=d42b9f3a",
+          "cs": "Nastavení menu, styl Jedno okno",
+          "en": "Menu settings, single window style"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/chone01/tp-mods/main/mody/tp-mod-menu/obrazky/03.webp?v=8f12f164",
+          "cs": "Nastavení modu TP Garáž v menu",
+          "en": "TP Garage settings inside the menu"
+        }
+      ],
       "changes": [
         {
           "version": "0.1.7",
@@ -110,7 +147,23 @@
         "gameface",
         "modsListApi"
       ],
-      "images": [],
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/chone01/tp-mods/main/mody/tp-platoon/obrazky/01.webp?v=c4c8f5a2",
+          "cs": "Karty hráčů a tlačítko Připraven v garáži",
+          "en": "Player cards and the Ready button in the garage"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/chone01/tp-mods/main/mody/tp-platoon/obrazky/02.webp?v=55f4edaa",
+          "cs": "Vzhled Kroužky při úpravě rozmístění",
+          "en": "Rings style while editing the layout"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/chone01/tp-mods/main/mody/tp-platoon/obrazky/03.webp?v=7a97be20",
+          "cs": "Celý editor rozmístění s ovládáním dole",
+          "en": "The full layout editor with its controls at the bottom"
+        }
+      ],
       "changes": [
         {
           "version": "0.2.5",
