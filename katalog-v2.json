@@ -1,0 +1,123 @@
+{
+  "format": 2,
+  "mods": [
+    {
+      "id": "tp-garaz",
+      "title": {
+        "cs": "TP Garáž",
+        "en": "TP Garage"
+      },
+      "short": {
+        "cs": "Uprav si garáž podle sebe: skryj, přesuň nebo zvětši měny, tlačítka a další prvky.",
+        "en": "Arrange the garage your way: hide, move or resize currencies, buttons and other elements."
+      },
+      "description": {
+        "cs": "TP Garáž ti dovolí upravit, co je v garáži vidět a kde to je.\n\nCo jde upravit:\n- horní lišta: profil hráče, Wot Plus, dny prémia, Prémiový obchod, tlačítko BITVA! a zálohy\n- měny: kredity, zlato, bony a volné zkušenosti\n- zbytek garáže: menu vlevo, pas, události a mise vpravo, název tanku, zpravodajství, posádka a výbava, bedny\n\nKaždý prvek jde skrýt, přesunout a zmenšit nebo zvětšit od 50 do 200 %. Při posouvání pomáhají vodicí čáry, které jdou vypnout. Prvky horní lišty a měny jde posouvat jen v horní části obrazovky.\n\nJak ho nastavit: otevři TP Mod Menu v dolní liště garáže a vyber TP Garáž. Rozmístění upravíš v záložce Rozložení tlačítkem UPRAVIT ROZMÍSTĚNÍ. Tlačítko VŠE DO VÝCHOZÍHO vrátí garáž do původní podoby.\n\nVyžaduje TP Mod Menu, OpenWG GameFace a ModsListApi.",
+        "en": "TP Garage lets you change what is shown in the garage and where it is placed.\n\nWhat you can adjust:\n- top bar: player profile, WoT Plus, premium days, Premium Shop, the BATTLE! button and reserves\n- currencies: credits, gold, bonds and free experience\n- the rest of the garage: the menu on the left, the pass, events and missions on the right, tank name, news, crew and equipment, crates\n\nEach element can be hidden, moved and resized from 50 to 200%. Guide lines help with alignment and can be turned off. Top bar elements and currencies can only be moved within the upper part of the screen.\n\nHow to set it up: open TP Mod Menu in the bottom bar of the garage and choose TP Garáž. To change the layout, open the Rozložení (Layout) tab and click UPRAVIT ROZMÍSTĚNÍ (Edit layout). The VŠE DO VÝCHOZÍHO (Reset everything) button restores the original garage.\n\nThe mod's interface is in Czech.\n\nRequires TP Mod Menu, OpenWG GameFace and ModsListApi."
+      },
+      "author": "Tejren-Production",
+      "category": "hangars",
+      "version": "0.1.3",
+      "gameVersion": "2.4.2.2",
+      "updated": "2026-12-25",
+      "modId": "tejren.tp_garage",
+      "file": "tejren.tp_garage_0.1.3.wotmod",
+      "url": "https://github.com/chone01/tp-mods/releases/download/tp-garaz-v0.1.3/tejren.tp_garage_0.1.3.wotmod",
+      "size": 55908,
+      "sha256": "475d1c684278abc54dc66c4fa6d237af1522c4ddfdc49afb392e047c8f6480c9",
+      "requires": [
+        "tp-mod-menu"
+      ],
+      "libs": [
+        "gameface",
+        "modsListApi"
+      ],
+      "images": [],
+      "changes": [
+        {
+          "version": "0.1.3",
+          "cs": "- První veřejná verze.",
+          "en": "- First public release."
+        }
+      ]
+    },
+    {
+      "id": "tp-mod-menu",
+      "title": {
+        "cs": "TP Mod Menu",
+        "en": "TP Mod Menu"
+      },
+      "short": {
+        "cs": "Společné okno s nastavením všech modů od Tejren-Production, které se otevírá přímo v garáži.",
+        "en": "A shared settings window for all Tejren-Production mods, opened directly in the garage."
+      },
+      "description": {
+        "cs": "TP Mod Menu je společné nastavení pro všechny mody od Tejren-Production. Každý náš nainstalovaný mod se v něm objeví sám, vlevo v seznamu, a jeho nastavení najdeš vpravo v záložkách.\n\nJak ho otevřít: v garáži klikni na seznam modů v dolní liště a vyber TP Mod Menu.\n\nCo v něm nastavíš:\n- styl okna: jedno okno, nebo oddělené desky\n- rozmazané pozadí pod panely a jeho sílu\n- velikost okna\n- zavírání klávesou Esc\n\nZměny se uloží tlačítkem POUŽÍT nebo ULOŽIT A ZAVŘÍT.\n\nMod sám o sobě garáž nemění. Potřebují ho ostatní mody od Tejren-Production.\n\nVyžaduje OpenWG GameFace a ModsListApi.",
+        "en": "TP Mod Menu is a shared settings window for all Tejren-Production mods. Each of our installed mods appears in the list on the left automatically, and its settings are shown in tabs on the right.\n\nHow to open it: in the garage, click the mod list in the bottom bar and choose TP Mod Menu.\n\nWhat you can set here:\n- window style: a single window or separate panels\n- the blurred background behind the panels and its strength\n- window size\n- closing with the Esc key\n\nChanges are saved with the POUŽÍT (Apply) or ULOŽIT A ZAVŘÍT (Save and close) button.\n\nThe mod does not change the garage by itself. Other Tejren-Production mods need it.\n\nThe mod's interface is in Czech.\n\nRequires OpenWG GameFace and ModsListApi."
+      },
+      "author": "Tejren-Production",
+      "category": "ui",
+      "version": "0.1.7",
+      "gameVersion": "2.4.2.2",
+      "updated": "2026-12-25",
+      "modId": "tejren.tp_modmenu",
+      "file": "tejren.tp_modmenu_0.1.7.wotmod",
+      "url": "https://github.com/chone01/tp-mods/releases/download/tp-mod-menu-v0.1.7/tejren.tp_modmenu_0.1.7.wotmod",
+      "size": 107027,
+      "sha256": "59f46c207f36555a1ef9254f51833edc7aeb93757a1d8789d9836c6254855b32",
+      "requires": [],
+      "libs": [
+        "gameface",
+        "modsListApi"
+      ],
+      "images": [],
+      "changes": [
+        {
+          "version": "0.1.7",
+          "cs": "- První veřejná verze.",
+          "en": "- First public release."
+        }
+      ]
+    },
+    {
+      "id": "tp-platoon",
+      "title": {
+        "cs": "TP Platoon",
+        "en": "TP Platoon"
+      },
+      "short": {
+        "cs": "Přehledná lišta čety přímo v garáži: hráči, jejich tanky a připravenost, chat a tlačítka na jednom místě.",
+        "en": "A clear platoon bar right in the garage: players, their tanks and ready status, chat and buttons in one place."
+      },
+      "description": {
+        "cs": "TP Platoon nahrazuje původní okno čety lištou, která je v garáži pořád vidět.\n\nCo umí:\n- ukáže každého hráče v četě, jeho tank a jestli je připravený\n- kliknutím na volné místo vytvoří četu a otevře pozvání hráčů\n- kliknutím na spoluhráče otevře nabídku hry, například pro předání velitele nebo vyhození z čety\n- chat čety, který jde skrýt; skrytý chat ukazuje počet nových zpráv\n- tlačítka Připraven a Opustit četu\n- dva vzhledy hráčů: karty nebo kroužky\n\nJak ho nastavit: otevři TP Mod Menu v dolní liště garáže a vyber TP Platoon. V záložce Rozložení můžeš každý prvek přesunout a změnit jeho velikost.\n\nVyžaduje TP Mod Menu, OpenWG GameFace a ModsListApi.",
+        "en": "TP Platoon replaces the original platoon window with a bar that is always visible in the garage.\n\nWhat it does:\n- shows every player in the platoon, their tank and whether they are ready\n- clicking an empty slot creates a platoon and opens the player invitation window\n- clicking a teammate opens the game's own menu, for example to hand over command or remove the player from the platoon\n- platoon chat that can be hidden; when hidden, it shows the number of new messages\n- Ready and Leave platoon buttons\n- two player styles: cards or rings\n\nHow to set it up: open TP Mod Menu in the bottom bar of the garage and choose TP Platoon. In the Rozložení (Layout) tab you can move and resize each element.\n\nThe mod's interface is in Czech.\n\nRequires TP Mod Menu, OpenWG GameFace and ModsListApi."
+      },
+      "author": "Tejren-Production",
+      "category": "ui",
+      "version": "0.2.5",
+      "gameVersion": "2.4.2.2",
+      "updated": "2026-12-25",
+      "modId": "tejren.tp_platoon",
+      "file": "tejren.tp_platoon_0.2.5.wotmod",
+      "url": "https://github.com/chone01/tp-mods/releases/download/tp-platoon-v0.2.5/tejren.tp_platoon_0.2.5.wotmod",
+      "size": 87016,
+      "sha256": "7a228b106e198786cf6e353cdd0b88bfda30d02a7d4373ea50345b031e0cee63",
+      "requires": [
+        "tp-mod-menu"
+      ],
+      "libs": [
+        "gameface",
+        "modsListApi"
+      ],
+      "images": [],
+      "changes": [
+        {
+          "version": "0.2.5",
+          "cs": "- První veřejná verze.",
+          "en": "- First public release."
+        }
+      ]
+    }
+  ]
+}
