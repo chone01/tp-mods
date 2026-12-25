@@ -39,6 +39,11 @@
       "file": "obrazky/03.webp",
       "cs": "Celý editor rozmístění s ovládáním dole",
       "en": "The full layout editor with its controls at the bottom"
+    },
+    {
+      "file": "obrazky/04.webp",
+      "cs": "Chat čety (snímek ze starší verze 0.2.5)",
+      "en": "Platoon chat (screenshot from older version 0.2.5)"
     }
   ]
 }
