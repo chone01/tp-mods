@@ -167,6 +167,11 @@
           "url": "https://raw.githubusercontent.com/chone01/tp-mods/main/mody/tp-platoon/obrazky/03.webp?v=7a97be20",
           "cs": "Celý editor rozmístění s ovládáním dole",
           "en": "The full layout editor with its controls at the bottom"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/chone01/tp-mods/main/mody/tp-platoon/obrazky/04.webp?v=f6eddca8",
+          "cs": "Chat čety (snímek ze starší verze 0.2.5)",
+          "en": "Platoon chat (screenshot from older version 0.2.5)"
         }
       ],
       "changes": [
