@@ -14,9 +14,9 @@
   },
   "author": "Tejren-Production",
   "category": "ui",
-  "version": "0.1.7",
+  "version": "0.1.8",
   "gameVersion": "2.4.2.2",
-  "file": "tejren.tp_modmenu_0.1.7.wotmod",
+  "file": "tejren.tp_modmenu_0.1.8.wotmod",
   "requires": [],
   "libraries": [
     "OpenWG GameFace",
