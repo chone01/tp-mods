@@ -9,20 +9,25 @@
     "en": "A shared settings window for all Tejren-Production mods, opened directly in the garage."
   },
   "description": {
-    "cs": "TP Mod Menu je společné nastavení pro všechny mody od Tejren-Production. Každý náš nainstalovaný mod se v něm objeví sám, vlevo v seznamu, a jeho nastavení najdeš vpravo v záložkách.\n\nJak ho otevřít: v garáži klikni na seznam modů v dolní liště a vyber TP Mod Menu.\n\nCo v něm nastavíš:\n- styl okna: jedno okno, nebo oddělené desky\n- rozmazané pozadí pod panely a jeho sílu\n- velikost okna\n- zavírání klávesou Esc\n\nZměny se uloží tlačítkem POUŽÍT nebo ULOŽIT A ZAVŘÍT.\n\nMod sám o sobě garáž nemění. Potřebují ho ostatní mody od Tejren-Production.\n\nVyžaduje OpenWG GameFace a ModsListApi.",
-    "en": "TP Mod Menu is a shared settings window for all Tejren-Production mods. Each of our installed mods appears in the list on the left automatically, and its settings are shown in tabs on the right.\n\nHow to open it: in the garage, click the mod list in the bottom bar and choose TP Mod Menu.\n\nWhat you can set here:\n- window style: a single window or separate panels\n- the blurred background behind the panels and its strength\n- window size\n- closing with the Esc key\n\nChanges are saved with the POUŽÍT (Apply) or ULOŽIT A ZAVŘÍT (Save and close) button.\n\nThe mod does not change the garage by itself. Other Tejren-Production mods need it.\n\nThe mod's interface is in Czech.\n\nRequires OpenWG GameFace and ModsListApi."
+    "cs": "TP Mod Menu je společné nastavení pro všechny mody od Tejren-Production. Každý náš nainstalovaný mod se v něm objeví sám, vlevo v seznamu, a jeho nastavení najdeš vpravo v záložkách.\n\nJak ho otevřít: v garáži klikni na seznam modů v dolní liště a vyber TP Mod Menu.\n\nCo v něm nastavíš:\n- styl okna: jedno okno, nebo oddělené desky\n- rozmazané pozadí pod panely a jeho sílu\n- velikost okna\n- zavírání klávesou Esc\n\nZměny se uloží tlačítkem POUŽÍT nebo ULOŽIT A ZAVŘÍT.\n\nMod sám o sobě garáž nemění. Potřebují ho ostatní mody od Tejren-Production.\n\nJazyk: v základu angličtina, češtinu zapneš v TP Mod Menu v záložce Settings. Přepne se tím ve všech modech od Tejren-Production.\n\nVyžaduje OpenWG GameFace a ModsListApi.",
+    "en": "TP Mod Menu is a shared settings window for all Tejren-Production mods. Each of our installed mods appears in the list on the left automatically, and its settings are shown in tabs on the right.\n\nHow to open it: in the garage, click the mod list in the bottom bar and choose TP Mod Menu.\n\nWhat you can set here:\n- window style: a single window or separate panels\n- the blurred background behind the panels and its strength\n- window size\n- closing with the Esc key\n\nChanges are saved with the APPLY or SAVE AND CLOSE button.\n\nThe mod does not change the garage by itself. Other Tejren-Production mods need it.\n\nLanguages: English (default) and Czech. You can switch in TP Mod Menu, in the Settings tab. The choice applies to all Tejren-Production mods.\n\nRequires OpenWG GameFace and ModsListApi."
   },
   "author": "Tejren-Production",
   "category": "ui",
-  "version": "0.1.8",
+  "version": "0.1.9",
   "gameVersion": "2.4.2.2",
-  "file": "tejren.tp_modmenu_0.1.8.wotmod",
+  "file": "tejren.tp_modmenu_0.1.9.wotmod",
   "requires": [],
   "libraries": [
     "OpenWG GameFace",
     "ModsListApi"
   ],
   "images": [
+    {
+      "file": "obrazky/nahled.webp",
+      "cs": "TP Mod Menu",
+      "en": "TP Mod Menu"
+    },
     {
       "file": "obrazky/01.webp",
       "cs": "Nastavení menu, styl Oddělené desky",
@@ -35,7 +40,7 @@
     },
     {
       "file": "obrazky/03.webp",
-      "cs": "Nastavení modu TP Garáž v menu",
+      "cs": "Nastavení modu TP Garage v menu",
       "en": "TP Garage settings inside the menu"
     }
   ]
