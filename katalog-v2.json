@@ -4,7 +4,7 @@
     {
       "id": "tp-garaz",
       "title": {
-        "cs": "TP Garáž",
+        "cs": "TP Garage",
         "en": "TP Garage"
       },
       "short": {
@@ -12,19 +12,19 @@
         "en": "Arrange the garage your way: hide, move or resize currencies, buttons and other elements."
       },
       "description": {
-        "cs": "TP Garáž ti dovolí upravit, co je v garáži vidět a kde to je.\n\nCo jde upravit:\n- horní lišta: profil hráče, Wot Plus, dny prémia, Prémiový obchod, tlačítko BITVA! a zálohy\n- měny: kredity, zlato, bony a volné zkušenosti\n- zbytek garáže: menu vlevo, pas, události a mise vpravo, název tanku, zpravodajství, posádka a výbava, bedny\n\nKaždý prvek jde skrýt, přesunout a zmenšit nebo zvětšit od 50 do 200 %. Při posouvání pomáhají vodicí čáry, které jdou vypnout. Prvky horní lišty a měny jde posouvat jen v horní části obrazovky.\n\nJak ho nastavit: otevři TP Mod Menu v dolní liště garáže a vyber TP Garáž. Rozmístění upravíš v záložce Rozložení tlačítkem UPRAVIT ROZMÍSTĚNÍ. Tlačítko VŠE DO VÝCHOZÍHO vrátí garáž do původní podoby.\n\nVyžaduje TP Mod Menu, OpenWG GameFace a ModsListApi.",
-        "en": "TP Garage lets you change what is shown in the garage and where it is placed.\n\nWhat you can adjust:\n- top bar: player profile, WoT Plus, premium days, Premium Shop, the BATTLE! button and reserves\n- currencies: credits, gold, bonds and free experience\n- the rest of the garage: the menu on the left, the pass, events and missions on the right, tank name, news, crew and equipment, crates\n\nEach element can be hidden, moved and resized from 50 to 200%. Guide lines help with alignment and can be turned off. Top bar elements and currencies can only be moved within the upper part of the screen.\n\nHow to set it up: open TP Mod Menu in the bottom bar of the garage and choose TP Garáž. To change the layout, open the Rozložení (Layout) tab and click UPRAVIT ROZMÍSTĚNÍ (Edit layout). The VŠE DO VÝCHOZÍHO (Reset everything) button restores the original garage.\n\nThe mod's interface is in Czech.\n\nRequires TP Mod Menu, OpenWG GameFace and ModsListApi."
+        "cs": "TP Garage ti dovolí upravit, co je v garáži vidět a kde to je.\n\nCo jde upravit:\n- horní lišta: profil hráče, Wot Plus, dny prémia, Prémiový obchod, tlačítko BITVA! a zálohy\n- měny: kredity, zlato, bony a volné zkušenosti\n- zbytek garáže: menu vlevo, pas, události a mise vpravo, název tanku, zpravodajství, posádka a výbava, bedny\n\nKaždý prvek jde skrýt, přesunout a zmenšit nebo zvětšit od 50 do 200 %. Při posouvání pomáhají vodicí čáry, které jdou vypnout. Prvky horní lišty a měny jde posouvat jen v horní části obrazovky.\n\nJak ho nastavit: otevři TP Mod Menu v dolní liště garáže a vyber TP Garage. Rozmístění upravíš v záložce Rozložení tlačítkem UPRAVIT ROZMÍSTĚNÍ. Tlačítko VŠE DO VÝCHOZÍHO vrátí garáž do původní podoby.\n\nJazyk: v základu angličtina, češtinu zapneš v TP Mod Menu v záložce Settings. Přepne se tím ve všech modech od Tejren-Production.\n\nVyžaduje TP Mod Menu, OpenWG GameFace a ModsListApi.",
+        "en": "TP Garage lets you change what is shown in the garage and where it is placed.\n\nWhat you can adjust:\n- top bar: player profile, WoT Plus, premium days, Premium Shop, the BATTLE! button and reserves\n- currencies: credits, gold, bonds and free experience\n- the rest of the garage: the menu on the left, the pass, events and missions on the right, tank name, news, crew and equipment, crates\n\nEach element can be hidden, moved and resized from 50 to 200%. Guide lines help with alignment and can be turned off. Top bar elements and currencies can only be moved within the upper part of the screen.\n\nHow to set it up: open TP Mod Menu in the bottom bar of the garage and choose TP Garage. To change the layout, open the Layout tab and click EDIT LAYOUT. The RESET EVERYTHING button restores the original garage.\n\nLanguages: English (default) and Czech. You can switch in TP Mod Menu, in the Settings tab. The choice applies to all Tejren-Production mods.\n\nRequires TP Mod Menu, OpenWG GameFace and ModsListApi."
       },
       "author": "Tejren-Production",
       "category": "hangars",
-      "version": "0.1.3",
+      "version": "0.1.4",
       "gameVersion": "2.4.2.2",
       "updated": "2026-12-25",
       "modId": "tejren.tp_garage",
-      "file": "tejren.tp_garage_0.1.3.wotmod",
-      "url": "https://github.com/chone01/tp-mods/releases/download/tp-garaz-v0.1.3/tejren.tp_garage_0.1.3.wotmod",
-      "size": 55908,
-      "sha256": "475d1c684278abc54dc66c4fa6d237af1522c4ddfdc49afb392e047c8f6480c9",
+      "file": "tejren.tp_garage_0.1.4.wotmod",
+      "url": "https://github.com/chone01/tp-mods/releases/download/tp-garaz-v0.1.4/tejren.tp_garage_0.1.4.wotmod",
+      "size": 59601,
+      "sha256": "140d6bbc94324ba03f2d6e6be1788eb5d7cc849ceb65495b8e6536fbb6b14f93",
       "requires": [
         "tp-mod-menu"
       ],
@@ -33,6 +33,11 @@
         "modsListApi"
       ],
       "images": [
+        {
+          "url": "https://raw.githubusercontent.com/chone01/tp-mods/main/mody/tp-garaz/obrazky/nahled.webp?v=176ca168",
+          "cs": "TP Garage",
+          "en": "TP Garage"
+        },
         {
           "url": "https://raw.githubusercontent.com/chone01/tp-mods/main/mody/tp-garaz/obrazky/01.webp?v=730e7eaf",
           "cs": "Úprava rozmístění prvků garáže s vodicími čarami",
@@ -56,6 +61,11 @@
       ],
       "changes": [
         {
+          "version": "0.1.4",
+          "cs": "- Mod se nově jmenuje TP Garage.\n- Mod je nově anglicky a česky. Jazyk se řídí nastavením v TP Mod Menu.",
+          "en": "- The mod is now called TP Garage.\n- The mod is now available in English and Czech. The language follows the TP Mod Menu setting."
+        },
+        {
           "version": "0.1.3",
           "cs": "- První veřejná verze.",
           "en": "- First public release."
@@ -73,25 +83,30 @@
         "en": "A shared settings window for all Tejren-Production mods, opened directly in the garage."
       },
       "description": {
-        "cs": "TP Mod Menu je společné nastavení pro všechny mody od Tejren-Production. Každý náš nainstalovaný mod se v něm objeví sám, vlevo v seznamu, a jeho nastavení najdeš vpravo v záložkách.\n\nJak ho otevřít: v garáži klikni na seznam modů v dolní liště a vyber TP Mod Menu.\n\nCo v něm nastavíš:\n- styl okna: jedno okno, nebo oddělené desky\n- rozmazané pozadí pod panely a jeho sílu\n- velikost okna\n- zavírání klávesou Esc\n\nZměny se uloží tlačítkem POUŽÍT nebo ULOŽIT A ZAVŘÍT.\n\nMod sám o sobě garáž nemění. Potřebují ho ostatní mody od Tejren-Production.\n\nVyžaduje OpenWG GameFace a ModsListApi.",
-        "en": "TP Mod Menu is a shared settings window for all Tejren-Production mods. Each of our installed mods appears in the list on the left automatically, and its settings are shown in tabs on the right.\n\nHow to open it: in the garage, click the mod list in the bottom bar and choose TP Mod Menu.\n\nWhat you can set here:\n- window style: a single window or separate panels\n- the blurred background behind the panels and its strength\n- window size\n- closing with the Esc key\n\nChanges are saved with the POUŽÍT (Apply) or ULOŽIT A ZAVŘÍT (Save and close) button.\n\nThe mod does not change the garage by itself. Other Tejren-Production mods need it.\n\nThe mod's interface is in Czech.\n\nRequires OpenWG GameFace and ModsListApi."
+        "cs": "TP Mod Menu je společné nastavení pro všechny mody od Tejren-Production. Každý náš nainstalovaný mod se v něm objeví sám, vlevo v seznamu, a jeho nastavení najdeš vpravo v záložkách.\n\nJak ho otevřít: v garáži klikni na seznam modů v dolní liště a vyber TP Mod Menu.\n\nCo v něm nastavíš:\n- styl okna: jedno okno, nebo oddělené desky\n- rozmazané pozadí pod panely a jeho sílu\n- velikost okna\n- zavírání klávesou Esc\n\nZměny se uloží tlačítkem POUŽÍT nebo ULOŽIT A ZAVŘÍT.\n\nMod sám o sobě garáž nemění. Potřebují ho ostatní mody od Tejren-Production.\n\nJazyk: v základu angličtina, češtinu zapneš v TP Mod Menu v záložce Settings. Přepne se tím ve všech modech od Tejren-Production.\n\nVyžaduje OpenWG GameFace a ModsListApi.",
+        "en": "TP Mod Menu is a shared settings window for all Tejren-Production mods. Each of our installed mods appears in the list on the left automatically, and its settings are shown in tabs on the right.\n\nHow to open it: in the garage, click the mod list in the bottom bar and choose TP Mod Menu.\n\nWhat you can set here:\n- window style: a single window or separate panels\n- the blurred background behind the panels and its strength\n- window size\n- closing with the Esc key\n\nChanges are saved with the APPLY or SAVE AND CLOSE button.\n\nThe mod does not change the garage by itself. Other Tejren-Production mods need it.\n\nLanguages: English (default) and Czech. You can switch in TP Mod Menu, in the Settings tab. The choice applies to all Tejren-Production mods.\n\nRequires OpenWG GameFace and ModsListApi."
       },
       "author": "Tejren-Production",
       "category": "ui",
-      "version": "0.1.8",
+      "version": "0.1.9",
       "gameVersion": "2.4.2.2",
       "updated": "2026-12-25",
       "modId": "tejren.tp_modmenu",
-      "file": "tejren.tp_modmenu_0.1.8.wotmod",
-      "url": "https://github.com/chone01/tp-mods/releases/download/tp-mod-menu-v0.1.8/tejren.tp_modmenu_0.1.8.wotmod",
-      "size": 107196,
-      "sha256": "345c8bd97ec2c345db688220b00956734b05646d8d6cadb969b8ef2cdefc1636",
+      "file": "tejren.tp_modmenu_0.1.9.wotmod",
+      "url": "https://github.com/chone01/tp-mods/releases/download/tp-mod-menu-v0.1.9/tejren.tp_modmenu_0.1.9.wotmod",
+      "size": 92384,
+      "sha256": "704c0eec6213f8cddf29594fdc5ce7388cc575b45d6b5d60db3966ebf67bc814",
       "requires": [],
       "libs": [
         "gameface",
         "modsListApi"
       ],
       "images": [
+        {
+          "url": "https://raw.githubusercontent.com/chone01/tp-mods/main/mody/tp-mod-menu/obrazky/nahled.webp?v=8bda7889",
+          "cs": "TP Mod Menu",
+          "en": "TP Mod Menu"
+        },
         {
           "url": "https://raw.githubusercontent.com/chone01/tp-mods/main/mody/tp-mod-menu/obrazky/01.webp?v=f4da1685",
           "cs": "Nastavení menu, styl Oddělené desky",
@@ -104,11 +119,16 @@
         },
         {
           "url": "https://raw.githubusercontent.com/chone01/tp-mods/main/mody/tp-mod-menu/obrazky/03.webp?v=8f12f164",
-          "cs": "Nastavení modu TP Garáž v menu",
+          "cs": "Nastavení modu TP Garage v menu",
           "en": "TP Garage settings inside the menu"
         }
       ],
       "changes": [
+        {
+          "version": "0.1.9",
+          "cs": "- Menu je nově anglicky a česky. V základu je angličtina, jazyk přepneš v nastavení a platí pro všechny TP mody.\n- Mody mají v seznamu vlastní ikony.",
+          "en": "- The menu is now available in English and Czech. English is the default; the language can be changed in the settings and applies to all TP mods.\n- Mods have their own icons in the list."
+        },
         {
           "version": "0.1.8",
           "cs": "- Tlačítko minus u posuvníků je zase vidět.\n- Panely jsou tmavší, aby pod nimi méně prosvítaly ikony hry.",
@@ -132,19 +152,19 @@
         "en": "A clear platoon bar right in the garage: players, their tanks and ready status, chat and buttons in one place."
       },
       "description": {
-        "cs": "TP Platoon nahrazuje původní okno čety lištou, která je v garáži pořád vidět.\n\nCo umí:\n- ukáže každého hráče v četě, jeho tank a jestli je připravený\n- kliknutím na volné místo vytvoří četu a otevře pozvání hráčů\n- kliknutím na spoluhráče otevře nabídku hry, například pro předání velitele nebo vyhození z čety\n- chat čety, který jde skrýt; skrytý chat ukazuje počet nových zpráv\n- tlačítka Připraven a Opustit četu\n- dva vzhledy hráčů: karty nebo kroužky\n\nJak ho nastavit: otevři TP Mod Menu v dolní liště garáže a vyber TP Platoon. V záložce Rozložení můžeš každý prvek přesunout a změnit jeho velikost.\n\nVyžaduje TP Mod Menu, OpenWG GameFace a ModsListApi.",
-        "en": "TP Platoon replaces the original platoon window with a bar that is always visible in the garage.\n\nWhat it does:\n- shows every player in the platoon, their tank and whether they are ready\n- clicking an empty slot creates a platoon and opens the player invitation window\n- clicking a teammate opens the game's own menu, for example to hand over command or remove the player from the platoon\n- platoon chat that can be hidden; when hidden, it shows the number of new messages\n- Ready and Leave platoon buttons\n- two player styles: cards or rings\n\nHow to set it up: open TP Mod Menu in the bottom bar of the garage and choose TP Platoon. In the Rozložení (Layout) tab you can move and resize each element.\n\nThe mod's interface is in Czech.\n\nRequires TP Mod Menu, OpenWG GameFace and ModsListApi."
+        "cs": "TP Platoon nahrazuje původní okno čety lištou, která je v garáži pořád vidět.\n\nCo umí:\n- ukáže každého hráče v četě, jeho tank a jestli je připravený\n- kliknutím na volné místo vytvoří četu a otevře pozvání hráčů\n- kliknutím na spoluhráče otevře nabídku hry, například pro předání velitele nebo vyhození z čety\n- chat čety, který jde skrýt; skrytý chat ukazuje počet nových zpráv\n- tlačítka Připraven a Opustit četu\n- dva vzhledy hráčů: karty nebo kroužky\n\nJak ho nastavit: otevři TP Mod Menu v dolní liště garáže a vyber TP Platoon. V záložce Rozložení můžeš každý prvek přesunout a změnit jeho velikost.\n\nJazyk: v základu angličtina, češtinu zapneš v TP Mod Menu v záložce Settings. Přepne se tím ve všech modech od Tejren-Production.\n\nVyžaduje TP Mod Menu, OpenWG GameFace a ModsListApi.",
+        "en": "TP Platoon replaces the original platoon window with a bar that is always visible in the garage.\n\nWhat it does:\n- shows every player in the platoon, their tank and whether they are ready\n- clicking an empty slot creates a platoon and opens the player invitation window\n- clicking a teammate opens the game's own menu, for example to hand over command or remove the player from the platoon\n- platoon chat that can be hidden; when hidden, it shows the number of new messages\n- Ready and Leave platoon buttons\n- two player styles: cards or rings\n\nHow to set it up: open TP Mod Menu in the bottom bar of the garage and choose TP Platoon. In the Layout tab you can move and resize each element.\n\nLanguages: English (default) and Czech. You can switch in TP Mod Menu, in the Settings tab. The choice applies to all Tejren-Production mods.\n\nRequires TP Mod Menu, OpenWG GameFace and ModsListApi."
       },
       "author": "Tejren-Production",
       "category": "ui",
-      "version": "0.2.6",
+      "version": "0.2.7",
       "gameVersion": "2.4.2.2",
       "updated": "2026-12-25",
       "modId": "tejren.tp_platoon",
-      "file": "tejren.tp_platoon_0.2.6.wotmod",
-      "url": "https://github.com/chone01/tp-mods/releases/download/tp-platoon-v0.2.6/tejren.tp_platoon_0.2.6.wotmod",
-      "size": 90737,
-      "sha256": "b939da4cdec98f17cd73ae275e495e0d70d15d04a18bf8a9773adc7078130ca2",
+      "file": "tejren.tp_platoon_0.2.7.wotmod",
+      "url": "https://github.com/chone01/tp-mods/releases/download/tp-platoon-v0.2.7/tejren.tp_platoon_0.2.7.wotmod",
+      "size": 94029,
+      "sha256": "e9d23d1f063d8989574cda2c305fd211298984fecbd1a6c5632eee7dab756dd4",
       "requires": [
         "tp-mod-menu"
       ],
@@ -153,6 +173,11 @@
         "modsListApi"
       ],
       "images": [
+        {
+          "url": "https://raw.githubusercontent.com/chone01/tp-mods/main/mody/tp-platoon/obrazky/nahled.webp?v=1a16e900",
+          "cs": "TP Platoon",
+          "en": "TP Platoon"
+        },
         {
           "url": "https://raw.githubusercontent.com/chone01/tp-mods/main/mody/tp-platoon/obrazky/01.webp?v=c4c8f5a2",
           "cs": "Karty hráčů a tlačítko Připraven v garáži",
@@ -175,6 +200,11 @@
         }
       ],
       "changes": [
+        {
+          "version": "0.2.7",
+          "cs": "- Mod je nově anglicky a česky. Jazyk se řídí nastavením v TP Mod Menu.",
+          "en": "- The mod is now available in English and Czech. The language follows the TP Mod Menu setting."
+        },
         {
           "version": "0.2.6",
           "cs": "- Velitel čety je označený hvězdičkou.\n- Tvůj tank se na kartě ukáže i předtím, než klikneš na Připraven.\n- Zprávy v chatu jsou přehlednější a hlášky hry už nemají navíc dvojtečku.\n- Otevřený chat má vlastní místo, které jde nastavit v editoru rozmístění.",
