@@ -1,7 +1,7 @@
 {
   "id": "tp-garaz",
   "title": {
-    "cs": "TP Garáž",
+    "cs": "TP Garage",
     "en": "TP Garage"
   },
   "short": {
@@ -9,14 +9,14 @@
     "en": "Arrange the garage your way: hide, move or resize currencies, buttons and other elements."
   },
   "description": {
-    "cs": "TP Garáž ti dovolí upravit, co je v garáži vidět a kde to je.\n\nCo jde upravit:\n- horní lišta: profil hráče, Wot Plus, dny prémia, Prémiový obchod, tlačítko BITVA! a zálohy\n- měny: kredity, zlato, bony a volné zkušenosti\n- zbytek garáže: menu vlevo, pas, události a mise vpravo, název tanku, zpravodajství, posádka a výbava, bedny\n\nKaždý prvek jde skrýt, přesunout a zmenšit nebo zvětšit od 50 do 200 %. Při posouvání pomáhají vodicí čáry, které jdou vypnout. Prvky horní lišty a měny jde posouvat jen v horní části obrazovky.\n\nJak ho nastavit: otevři TP Mod Menu v dolní liště garáže a vyber TP Garáž. Rozmístění upravíš v záložce Rozložení tlačítkem UPRAVIT ROZMÍSTĚNÍ. Tlačítko VŠE DO VÝCHOZÍHO vrátí garáž do původní podoby.\n\nVyžaduje TP Mod Menu, OpenWG GameFace a ModsListApi.",
-    "en": "TP Garage lets you change what is shown in the garage and where it is placed.\n\nWhat you can adjust:\n- top bar: player profile, WoT Plus, premium days, Premium Shop, the BATTLE! button and reserves\n- currencies: credits, gold, bonds and free experience\n- the rest of the garage: the menu on the left, the pass, events and missions on the right, tank name, news, crew and equipment, crates\n\nEach element can be hidden, moved and resized from 50 to 200%. Guide lines help with alignment and can be turned off. Top bar elements and currencies can only be moved within the upper part of the screen.\n\nHow to set it up: open TP Mod Menu in the bottom bar of the garage and choose TP Garáž. To change the layout, open the Rozložení (Layout) tab and click UPRAVIT ROZMÍSTĚNÍ (Edit layout). The VŠE DO VÝCHOZÍHO (Reset everything) button restores the original garage.\n\nThe mod's interface is in Czech.\n\nRequires TP Mod Menu, OpenWG GameFace and ModsListApi."
+    "cs": "TP Garage ti dovolí upravit, co je v garáži vidět a kde to je.\n\nCo jde upravit:\n- horní lišta: profil hráče, Wot Plus, dny prémia, Prémiový obchod, tlačítko BITVA! a zálohy\n- měny: kredity, zlato, bony a volné zkušenosti\n- zbytek garáže: menu vlevo, pas, události a mise vpravo, název tanku, zpravodajství, posádka a výbava, bedny\n\nKaždý prvek jde skrýt, přesunout a zmenšit nebo zvětšit od 50 do 200 %. Při posouvání pomáhají vodicí čáry, které jdou vypnout. Prvky horní lišty a měny jde posouvat jen v horní části obrazovky.\n\nJak ho nastavit: otevři TP Mod Menu v dolní liště garáže a vyber TP Garage. Rozmístění upravíš v záložce Rozložení tlačítkem UPRAVIT ROZMÍSTĚNÍ. Tlačítko VŠE DO VÝCHOZÍHO vrátí garáž do původní podoby.\n\nJazyk: v základu angličtina, češtinu zapneš v TP Mod Menu v záložce Settings. Přepne se tím ve všech modech od Tejren-Production.\n\nVyžaduje TP Mod Menu, OpenWG GameFace a ModsListApi.",
+    "en": "TP Garage lets you change what is shown in the garage and where it is placed.\n\nWhat you can adjust:\n- top bar: player profile, WoT Plus, premium days, Premium Shop, the BATTLE! button and reserves\n- currencies: credits, gold, bonds and free experience\n- the rest of the garage: the menu on the left, the pass, events and missions on the right, tank name, news, crew and equipment, crates\n\nEach element can be hidden, moved and resized from 50 to 200%. Guide lines help with alignment and can be turned off. Top bar elements and currencies can only be moved within the upper part of the screen.\n\nHow to set it up: open TP Mod Menu in the bottom bar of the garage and choose TP Garage. To change the layout, open the Layout tab and click EDIT LAYOUT. The RESET EVERYTHING button restores the original garage.\n\nLanguages: English (default) and Czech. You can switch in TP Mod Menu, in the Settings tab. The choice applies to all Tejren-Production mods.\n\nRequires TP Mod Menu, OpenWG GameFace and ModsListApi."
   },
   "author": "Tejren-Production",
   "category": "hangars",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "gameVersion": "2.4.2.2",
-  "file": "tejren.tp_garage_0.1.3.wotmod",
+  "file": "tejren.tp_garage_0.1.4.wotmod",
   "requires": [
     "tp-mod-menu"
   ],
@@ -25,6 +25,11 @@
     "ModsListApi"
   ],
   "images": [
+    {
+      "file": "obrazky/nahled.webp",
+      "cs": "TP Garage",
+      "en": "TP Garage"
+    },
     {
       "file": "obrazky/01.webp",
       "cs": "Úprava rozmístění prvků garáže s vodicími čarami",
