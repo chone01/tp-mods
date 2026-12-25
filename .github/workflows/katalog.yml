@@ -1,0 +1,37 @@
+name: Katalog
+on:
+  push:
+    branches: [main]
+    paths: ['mody/**', '.github/**']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: katalog
+  cancel-in-progress: false
+jobs:
+  katalog:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      # zkontroluje mody, nove verze nahraje do Releases a zapise katalog-v2.json; vadny mod preskoci a na konci ohlasi chybu
+      - id: build
+        run: node .github/scripts/katalog.js --publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        continue-on-error: true
+      - name: Ulozit katalog-v2.json
+        run: |
+          git add katalog-v2.json 2>/dev/null || exit 0
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Katalog: aktualizace"
+          for i in 1 2 3; do git pull --rebase origin main && git push origin HEAD:main && exit 0; sleep 3; done
+          exit 1
+      - name: Vysledek
+        if: steps.build.outcome == 'failure'
+        run: echo "Nektery mod ma chybu, podrobnosti jsou v kroku build." && exit 1
