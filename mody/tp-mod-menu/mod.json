@@ -1,0 +1,26 @@
+{
+  "id": "tp-mod-menu",
+  "title": {
+    "cs": "TP Mod Menu",
+    "en": "TP Mod Menu"
+  },
+  "short": {
+    "cs": "Společné okno s nastavením všech modů od Tejren-Production, které se otevírá přímo v garáži.",
+    "en": "A shared settings window for all Tejren-Production mods, opened directly in the garage."
+  },
+  "description": {
+    "cs": "TP Mod Menu je společné nastavení pro všechny mody od Tejren-Production. Každý náš nainstalovaný mod se v něm objeví sám, vlevo v seznamu, a jeho nastavení najdeš vpravo v záložkách.\n\nJak ho otevřít: v garáži klikni na seznam modů v dolní liště a vyber TP Mod Menu.\n\nCo v něm nastavíš:\n- styl okna: jedno okno, nebo oddělené desky\n- rozmazané pozadí pod panely a jeho sílu\n- velikost okna\n- zavírání klávesou Esc\n\nZměny se uloží tlačítkem POUŽÍT nebo ULOŽIT A ZAVŘÍT.\n\nMod sám o sobě garáž nemění. Potřebují ho ostatní mody od Tejren-Production.\n\nVyžaduje OpenWG GameFace a ModsListApi.",
+    "en": "TP Mod Menu is a shared settings window for all Tejren-Production mods. Each of our installed mods appears in the list on the left automatically, and its settings are shown in tabs on the right.\n\nHow to open it: in the garage, click the mod list in the bottom bar and choose TP Mod Menu.\n\nWhat you can set here:\n- window style: a single window or separate panels\n- the blurred background behind the panels and its strength\n- window size\n- closing with the Esc key\n\nChanges are saved with the POUŽÍT (Apply) or ULOŽIT A ZAVŘÍT (Save and close) button.\n\nThe mod does not change the garage by itself. Other Tejren-Production mods need it.\n\nThe mod's interface is in Czech.\n\nRequires OpenWG GameFace and ModsListApi."
+  },
+  "author": "Tejren-Production",
+  "category": "ui",
+  "version": "0.1.7",
+  "gameVersion": "2.4.2.2",
+  "file": "tejren.tp_modmenu_0.1.7.wotmod",
+  "requires": [],
+  "libraries": [
+    "OpenWG GameFace",
+    "ModsListApi"
+  ],
+  "images": []
+}
