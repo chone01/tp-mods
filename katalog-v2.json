@@ -78,14 +78,14 @@
       },
       "author": "Tejren-Production",
       "category": "ui",
-      "version": "0.1.7",
+      "version": "0.1.8",
       "gameVersion": "2.4.2.2",
       "updated": "2026-12-25",
       "modId": "tejren.tp_modmenu",
-      "file": "tejren.tp_modmenu_0.1.7.wotmod",
-      "url": "https://github.com/chone01/tp-mods/releases/download/tp-mod-menu-v0.1.7/tejren.tp_modmenu_0.1.7.wotmod",
-      "size": 107027,
-      "sha256": "59f46c207f36555a1ef9254f51833edc7aeb93757a1d8789d9836c6254855b32",
+      "file": "tejren.tp_modmenu_0.1.8.wotmod",
+      "url": "https://github.com/chone01/tp-mods/releases/download/tp-mod-menu-v0.1.8/tejren.tp_modmenu_0.1.8.wotmod",
+      "size": 107196,
+      "sha256": "345c8bd97ec2c345db688220b00956734b05646d8d6cadb969b8ef2cdefc1636",
       "requires": [],
       "libs": [
         "gameface",
@@ -110,6 +110,11 @@
       ],
       "changes": [
         {
+          "version": "0.1.8",
+          "cs": "- Tlačítko minus u posuvníků je zase vidět.\n- Panely jsou tmavší, aby pod nimi méně prosvítaly ikony hry.",
+          "en": "- The minus button next to sliders is visible again.\n- Panels are darker, so the game's icons show through less."
+        },
+        {
           "version": "0.1.7",
           "cs": "- První veřejná verze.",
           "en": "- First public release."
@@ -132,14 +137,14 @@
       },
       "author": "Tejren-Production",
       "category": "ui",
-      "version": "0.2.5",
+      "version": "0.2.6",
       "gameVersion": "2.4.2.2",
       "updated": "2026-12-25",
       "modId": "tejren.tp_platoon",
-      "file": "tejren.tp_platoon_0.2.5.wotmod",
-      "url": "https://github.com/chone01/tp-mods/releases/download/tp-platoon-v0.2.5/tejren.tp_platoon_0.2.5.wotmod",
-      "size": 87016,
-      "sha256": "7a228b106e198786cf6e353cdd0b88bfda30d02a7d4373ea50345b031e0cee63",
+      "file": "tejren.tp_platoon_0.2.6.wotmod",
+      "url": "https://github.com/chone01/tp-mods/releases/download/tp-platoon-v0.2.6/tejren.tp_platoon_0.2.6.wotmod",
+      "size": 90737,
+      "sha256": "b939da4cdec98f17cd73ae275e495e0d70d15d04a18bf8a9773adc7078130ca2",
       "requires": [
         "tp-mod-menu"
       ],
@@ -165,6 +170,11 @@
         }
       ],
       "changes": [
+        {
+          "version": "0.2.6",
+          "cs": "- Velitel čety je označený hvězdičkou.\n- Tvůj tank se na kartě ukáže i předtím, než klikneš na Připraven.\n- Zprávy v chatu jsou přehlednější a hlášky hry už nemají navíc dvojtečku.\n- Otevřený chat má vlastní místo, které jde nastavit v editoru rozmístění.",
+          "en": "- The platoon commander is marked with a star.\n- Your tank is shown on the card even before you click Ready.\n- Chat messages are easier to read, and game notices no longer have a stray colon.\n- The open chat has its own position, which can be set in the layout editor."
+        },
         {
           "version": "0.2.5",
           "cs": "- První veřejná verze.",
