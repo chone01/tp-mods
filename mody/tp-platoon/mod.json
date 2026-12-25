@@ -9,14 +9,14 @@
     "en": "A clear platoon bar right in the garage: players, their tanks and ready status, chat and buttons in one place."
   },
   "description": {
-    "cs": "TP Platoon nahrazuje původní okno čety lištou, která je v garáži pořád vidět.\n\nCo umí:\n- ukáže každého hráče v četě, jeho tank a jestli je připravený\n- kliknutím na volné místo vytvoří četu a otevře pozvání hráčů\n- kliknutím na spoluhráče otevře nabídku hry, například pro předání velitele nebo vyhození z čety\n- chat čety, který jde skrýt; skrytý chat ukazuje počet nových zpráv\n- tlačítka Připraven a Opustit četu\n- dva vzhledy hráčů: karty nebo kroužky\n\nJak ho nastavit: otevři TP Mod Menu v dolní liště garáže a vyber TP Platoon. V záložce Rozložení můžeš každý prvek přesunout a změnit jeho velikost.\n\nVyžaduje TP Mod Menu, OpenWG GameFace a ModsListApi.",
-    "en": "TP Platoon replaces the original platoon window with a bar that is always visible in the garage.\n\nWhat it does:\n- shows every player in the platoon, their tank and whether they are ready\n- clicking an empty slot creates a platoon and opens the player invitation window\n- clicking a teammate opens the game's own menu, for example to hand over command or remove the player from the platoon\n- platoon chat that can be hidden; when hidden, it shows the number of new messages\n- Ready and Leave platoon buttons\n- two player styles: cards or rings\n\nHow to set it up: open TP Mod Menu in the bottom bar of the garage and choose TP Platoon. In the Rozložení (Layout) tab you can move and resize each element.\n\nThe mod's interface is in Czech.\n\nRequires TP Mod Menu, OpenWG GameFace and ModsListApi."
+    "cs": "TP Platoon nahrazuje původní okno čety lištou, která je v garáži pořád vidět.\n\nCo umí:\n- ukáže každého hráče v četě, jeho tank a jestli je připravený\n- kliknutím na volné místo vytvoří četu a otevře pozvání hráčů\n- kliknutím na spoluhráče otevře nabídku hry, například pro předání velitele nebo vyhození z čety\n- chat čety, který jde skrýt; skrytý chat ukazuje počet nových zpráv\n- tlačítka Připraven a Opustit četu\n- dva vzhledy hráčů: karty nebo kroužky\n\nJak ho nastavit: otevři TP Mod Menu v dolní liště garáže a vyber TP Platoon. V záložce Rozložení můžeš každý prvek přesunout a změnit jeho velikost.\n\nJazyk: v základu angličtina, češtinu zapneš v TP Mod Menu v záložce Settings. Přepne se tím ve všech modech od Tejren-Production.\n\nVyžaduje TP Mod Menu, OpenWG GameFace a ModsListApi.",
+    "en": "TP Platoon replaces the original platoon window with a bar that is always visible in the garage.\n\nWhat it does:\n- shows every player in the platoon, their tank and whether they are ready\n- clicking an empty slot creates a platoon and opens the player invitation window\n- clicking a teammate opens the game's own menu, for example to hand over command or remove the player from the platoon\n- platoon chat that can be hidden; when hidden, it shows the number of new messages\n- Ready and Leave platoon buttons\n- two player styles: cards or rings\n\nHow to set it up: open TP Mod Menu in the bottom bar of the garage and choose TP Platoon. In the Layout tab you can move and resize each element.\n\nLanguages: English (default) and Czech. You can switch in TP Mod Menu, in the Settings tab. The choice applies to all Tejren-Production mods.\n\nRequires TP Mod Menu, OpenWG GameFace and ModsListApi."
   },
   "author": "Tejren-Production",
   "category": "ui",
-  "version": "0.2.6",
+  "version": "0.2.7",
   "gameVersion": "2.4.2.2",
-  "file": "tejren.tp_platoon_0.2.6.wotmod",
+  "file": "tejren.tp_platoon_0.2.7.wotmod",
   "requires": [
     "tp-mod-menu"
   ],
@@ -25,6 +25,11 @@
     "ModsListApi"
   ],
   "images": [
+    {
+      "file": "obrazky/nahled.webp",
+      "cs": "TP Platoon",
+      "en": "TP Platoon"
+    },
     {
       "file": "obrazky/01.webp",
       "cs": "Karty hráčů a tlačítko Připraven v garáži",

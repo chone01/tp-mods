@@ -1,5 +1,13 @@
 # TP Platoon
 
+## 0.2.7
+
+**Česky**
+- Mod je nově anglicky a česky. Jazyk se řídí nastavením v TP Mod Menu.
+
+**English**
+- The mod is now available in English and Czech. The language follows the TP Mod Menu setting.
+
 ## 0.2.6
 
 **Česky**
