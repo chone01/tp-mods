@@ -24,5 +24,26 @@
     "OpenWG GameFace",
     "ModsListApi"
   ],
-  "images": []
+  "images": [
+    {
+      "file": "obrazky/01.webp",
+      "cs": "Úprava rozmístění prvků garáže s vodicími čarami",
+      "en": "Editing the garage layout with guide lines"
+    },
+    {
+      "file": "obrazky/02.webp",
+      "cs": "Upravená garáž bez Wot Plus, dnů prémia a Prémiového obchodu",
+      "en": "Customized garage without WoT Plus, premium days and Premium Shop"
+    },
+    {
+      "file": "obrazky/03.webp",
+      "cs": "Výběr prvků, které se ukazují v horní liště",
+      "en": "Choosing which top bar elements are shown"
+    },
+    {
+      "file": "obrazky/04.webp",
+      "cs": "Záložka Rozložení",
+      "en": "The Layout tab"
+    }
+  ]
 }

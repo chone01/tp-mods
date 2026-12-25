@@ -24,5 +24,21 @@
     "OpenWG GameFace",
     "ModsListApi"
   ],
-  "images": []
+  "images": [
+    {
+      "file": "obrazky/01.webp",
+      "cs": "Karty hráčů a tlačítko Připraven v garáži",
+      "en": "Player cards and the Ready button in the garage"
+    },
+    {
+      "file": "obrazky/02.webp",
+      "cs": "Vzhled Kroužky při úpravě rozmístění",
+      "en": "Rings style while editing the layout"
+    },
+    {
+      "file": "obrazky/03.webp",
+      "cs": "Celý editor rozmístění s ovládáním dole",
+      "en": "The full layout editor with its controls at the bottom"
+    }
+  ]
 }

@@ -22,5 +22,21 @@
     "OpenWG GameFace",
     "ModsListApi"
   ],
-  "images": []
+  "images": [
+    {
+      "file": "obrazky/01.webp",
+      "cs": "Nastavení menu, styl Oddělené desky",
+      "en": "Menu settings, separate panels style"
+    },
+    {
+      "file": "obrazky/02.webp",
+      "cs": "Nastavení menu, styl Jedno okno",
+      "en": "Menu settings, single window style"
+    },
+    {
+      "file": "obrazky/03.webp",
+      "cs": "Nastavení modu TP Garáž v menu",
+      "en": "TP Garage settings inside the menu"
+    }
+  ]
 }
