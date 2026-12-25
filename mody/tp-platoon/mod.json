@@ -14,9 +14,9 @@
   },
   "author": "Tejren-Production",
   "category": "ui",
-  "version": "0.2.5",
+  "version": "0.2.6",
   "gameVersion": "2.4.2.2",
-  "file": "tejren.tp_platoon_0.2.5.wotmod",
+  "file": "tejren.tp_platoon_0.2.6.wotmod",
   "requires": [
     "tp-mod-menu"
   ],
