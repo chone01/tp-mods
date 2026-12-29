@@ -157,14 +157,14 @@
       },
       "author": "Tejren-Production",
       "category": "ui",
-      "version": "0.2.8",
+      "version": "0.3.0",
       "gameVersion": "2.4.2.2",
       "updated": "2026-12-29",
       "modId": "tejren.tp_platoon",
-      "file": "tejren.tp_platoon_0.2.8.wotmod",
-      "url": "https://github.com/chone01/tp-mods/releases/download/tp-platoon-v0.2.8/tejren.tp_platoon_0.2.8.wotmod",
-      "size": 97642,
-      "sha256": "0aed3dcbe250a14df50a86b0355d39db1ca882ffd986d3f748633756575c6b26",
+      "file": "tejren.tp_platoon_0.3.0.wotmod",
+      "url": "https://github.com/chone01/tp-mods/releases/download/tp-platoon-v0.3.0/tejren.tp_platoon_0.3.0.wotmod",
+      "size": 93919,
+      "sha256": "c820b65bfe7b003d310f83eb4f615501545cb3bc4f53677e094003cd0aa98fcb",
       "requires": [
         "tp-mod-menu"
       ],
@@ -200,6 +200,11 @@
         }
       ],
       "changes": [
+        {
+          "version": "0.3.0",
+          "cs": "- U hráče, který je v bitvě, se už neukazuje žádný tank, jen „V bitvě“.\n- Neukazuje se tank z minulé bitvy. Kdo ještě nedal Připraven, má u jména tank vybraný v garáži, pokud ho hra pošle.\n- Drobný úklid uvnitř modu; nastavení je jen v TP Mod Menu.",
+          "en": "- A player who is in battle no longer shows a tank, only that they are in battle.\n- The tank from the previous battle is no longer shown. A player who has not pressed Ready shows the tank selected in their garage, if the game sends it.\n- Small internal cleanup; settings are only in TP Mod Menu."
+        },
         {
           "version": "0.2.8",
           "cs": "- U tanku je značka typu (lehký, střední, těžký, stíhač tanků, dělostřelectvo) a na kartě i ikonka tanku jako v bitvě.\n- Tank spoluhráče se má ukázat už před tím, než dá Připraven.\n- Kliknutím na tlačítko čety v horní liště se otevře původní okno hry.",
