@@ -1,5 +1,17 @@
 # TP Platoon
 
+## 0.2.8
+
+**Česky**
+- U tanku je značka typu (lehký, střední, těžký, stíhač tanků, dělostřelectvo) a na kartě i ikonka tanku jako v bitvě.
+- Tank spoluhráče se má ukázat už před tím, než dá Připraven.
+- Kliknutím na tlačítko čety v horní liště se otevře původní okno hry.
+
+**English**
+- Each tank now has its class symbol (light, medium, heavy, tank destroyer, SPG), and cards also show the tank icon used in battle.
+- A teammate's tank should now appear before they press Ready.
+- Clicking the platoon button in the top bar opens the game's own window.
+
 ## 0.2.7
 
 **Česky**
