@@ -1,5 +1,15 @@
 # TP Mod Menu
 
+## 0.2.5
+
+**Česky**
+- Vzhledy jde vybírat z rozbalovacího seznamu s náhledem.
+- Posuvníky mají náhled, který se mění podle nastavené hodnoty.
+
+**English**
+- Styles can be picked from a drop-down list with a preview.
+- Sliders have a preview that follows the chosen value.
+
 ## 0.1.9
 
 **Česky**
