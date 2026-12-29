@@ -1,5 +1,17 @@
 # TP Platoon
 
+## 0.3.0
+
+**Česky**
+- U hráče, který je v bitvě, se už neukazuje žádný tank, jen „V bitvě“.
+- Neukazuje se tank z minulé bitvy. Kdo ještě nedal Připraven, má u jména tank vybraný v garáži, pokud ho hra pošle.
+- Drobný úklid uvnitř modu; nastavení je jen v TP Mod Menu.
+
+**English**
+- A player who is in battle no longer shows a tank, only that they are in battle.
+- The tank from the previous battle is no longer shown. A player who has not pressed Ready shows the tank selected in their garage, if the game sends it.
+- Small internal cleanup; settings are only in TP Mod Menu.
+
 ## 0.2.8
 
 **Česky**
