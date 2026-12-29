@@ -73,6 +73,62 @@
       ]
     },
     {
+      "id": "tp-marks",
+      "title": {
+        "cs": "TP Marks",
+        "en": "TP Marks"
+      },
+      "short": {
+        "cs": "Postup k pruhům na hlavni v bitvě i v garáži a WNX právě hrané bitvy.",
+        "en": "Marks of Excellence progress in battle and in the garage, plus the WNX of the current battle."
+      },
+      "description": {
+        "cs": "TP Marks ukazuje tvůj postup k pruhům na hlavni v bitvě i v garáži a WNX právě hrané bitvy.\n\nCo umí:\n- v bitvě panel s procenty a jejich změnou, poškozením s asistencí (spot, pásy, omráčení) a tvým průměrem\n- v garáži panel u vybraného tanku s tím, o kolik musí stoupnout průměr na další pruh\n- procenta na dlaždicích tanků v garáži\n- WNX bitvy jako samostatný panel (očekávané hodnoty tanků z tomato.gg)\n- několik vzhledů panelů s náhledem, nastavitelná velikost a průhlednost\n- panely v bitvě přesuneš s Ctrl a levým tlačítkem myši\n- každou část jde vypnout\n\nNastavení najdeš v TP Mod Menu. Jazyk: v základu angličtina, češtinu zapneš v TP Mod Menu v záložce Settings.\n\nHranice pruhů se stahují z Wargaming API, odhad po bitvě je přibližný.\n\nVyžaduje TP Mod Menu, OpenWG GameFace a ModsListApi.",
+        "en": "TP Marks shows your Marks of Excellence progress in battle and in the garage, plus the WNX of the battle you are playing.\n\nWhat it does:\n- in battle, a panel with your percentage and its change, damage with assistance (spotting, tracking, stun) and your average\n- in the garage, a panel for the selected tank showing how much your average has to rise for the next mark\n- percentages on the tank tiles in the garage\n- battle WNX as a separate panel (expected tank values from tomato.gg)\n- several panel styles with previews, adjustable size and transparency\n- move the battle panels with Ctrl and the left mouse button\n- every part can be switched off\n\nThe settings are in TP Mod Menu. Languages: English (default) and Czech, switched in TP Mod Menu, in the Settings tab.\n\nMark thresholds are downloaded from the Wargaming API; the estimate after a battle is approximate.\n\nRequires TP Mod Menu, OpenWG GameFace and ModsListApi."
+      },
+      "author": "Tejren-Production",
+      "category": "ui",
+      "version": "0.3.3",
+      "gameVersion": "2.4.2.2",
+      "updated": "2026-12-29",
+      "modId": "tejren.tp_marks",
+      "file": "tejren.tp_marks_0.3.3.wotmod",
+      "url": "https://github.com/chone01/tp-mods/releases/download/tp-marks-v0.3.3/tejren.tp_marks_0.3.3.wotmod",
+      "size": 1816301,
+      "sha256": "37be563316f159e685e11678acee9a9adccbf263db4a9d5f1192a221a5d83551",
+      "requires": [
+        "tp-mod-menu"
+      ],
+      "libs": [
+        "gameface",
+        "modsListApi"
+      ],
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/chone01/tp-mods/main/mody/tp-marks/obrazky/nahled.webp?v=ffe9129d",
+          "cs": "TP Marks",
+          "en": "TP Marks"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/chone01/tp-mods/main/mody/tp-marks/obrazky/01.webp?v=ee8f865c",
+          "cs": "Panel pruhů a WNX v bitvě",
+          "en": "Marks panel and WNX in battle"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/chone01/tp-mods/main/mody/tp-marks/obrazky/02.webp?v=4b4eb8f6",
+          "cs": "Procenta na dlaždicích tanků",
+          "en": "Percentages on tank tiles"
+        }
+      ],
+      "changes": [
+        {
+          "version": "0.3.3",
+          "cs": "- První vydání.",
+          "en": "- First release."
+        }
+      ]
+    },
+    {
       "id": "tp-mod-menu",
       "title": {
         "cs": "TP Mod Menu",
@@ -88,14 +144,14 @@
       },
       "author": "Tejren-Production",
       "category": "ui",
-      "version": "0.1.9",
+      "version": "0.2.5",
       "gameVersion": "2.4.2.2",
-      "updated": "2026-12-25",
+      "updated": "2026-12-29",
       "modId": "tejren.tp_modmenu",
-      "file": "tejren.tp_modmenu_0.1.9.wotmod",
-      "url": "https://github.com/chone01/tp-mods/releases/download/tp-mod-menu-v0.1.9/tejren.tp_modmenu_0.1.9.wotmod",
-      "size": 92384,
-      "sha256": "704c0eec6213f8cddf29594fdc5ce7388cc575b45d6b5d60db3966ebf67bc814",
+      "file": "tejren.tp_modmenu_0.2.5.wotmod",
+      "url": "https://github.com/chone01/tp-mods/releases/download/tp-mod-menu-v0.2.5/tejren.tp_modmenu_0.2.5.wotmod",
+      "size": 104654,
+      "sha256": "fdde7da75d526134db0148bdcc9ed01bbef6070fd1f94d76534cfed3c612a569",
       "requires": [],
       "libs": [
         "gameface",
@@ -124,6 +180,11 @@
         }
       ],
       "changes": [
+        {
+          "version": "0.2.5",
+          "cs": "- Vzhledy jde vybírat z rozbalovacího seznamu s náhledem.\n- Posuvníky mají náhled, který se mění podle nastavené hodnoty.",
+          "en": "- Styles can be picked from a drop-down list with a preview.\n- Sliders have a preview that follows the chosen value."
+        },
         {
           "version": "0.1.9",
           "cs": "- Menu je nově anglicky a česky. V základu je angličtina, jazyk přepneš v nastavení a platí pro všechny TP mody.\n- Mody mají v seznamu vlastní ikony.",
