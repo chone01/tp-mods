@@ -287,6 +287,57 @@
           "en": "- First public release."
         }
       ]
+    },
+    {
+      "id": "tp-race",
+      "title": {
+        "cs": "TP Race",
+        "en": "TP Race"
+      },
+      "short": {
+        "cs": "Závod o body v četě: kdo nasbírá víc za poškození, asistenci a další.",
+        "en": "A points race in your platoon: who collects more for damage, assistance and more."
+      },
+      "description": {
+        "cs": "TP Race je zábavný závod v četě. Každý hráč sbírá body z bitev a panel v garáži i v bitvě ukazuje, kdo vede.\n\nCo umí:\n- v základu 1 bod za 1 000 poškození\n- volitelně body za asistenci, kombinované poškození, zničené tanky, výhru a přežití\n- konec závodu tlačítkem, po počtu bitev nebo na cílový počet bodů\n- velitel čety pošle bodování do chatu čety, parťáci s modem ho uvidí a můžou si ho převzít\n- tři vzhledy panelu, nastavitelná velikost a průhlednost, přesun s Ctrl a levým tlačítkem myši\n- přepínač pro cvičné bitvy\n\nBody parťáků se přičtou po bitvě. Aby je viděli všichni, musí mít mod každý z čety. Je dělaný pro náhodné a cvičné bitvy. Kdo odejde z čety, přijde o body.\n\nNastavení najdeš v TP Mod Menu. Jazyk: v základu angličtina, češtinu zapneš v TP Mod Menu v záložce Settings.\n\nVyžaduje TP Mod Menu, OpenWG GameFace a ModsListApi.",
+        "en": "TP Race is a fun race inside your platoon. Every player collects points from battles and a panel in the garage and in battle shows who is leading.\n\nWhat it does:\n- by default 1 point for 1,000 damage\n- optional points for assistance, combined damage, destroyed tanks, a win and survival\n- the race ends by button, after a number of battles or at a points target\n- the platoon commander sends the scoring to the platoon chat; mates with the mod see it and can copy it\n- three panel styles, adjustable size and transparency, move it with Ctrl and the left mouse button\n- a switch for training battles\n\nMates' points are added after the battle. To see the panel, everyone in the platoon needs the mod. It is made for random and training battles. Leaving the platoon wipes that player's points.\n\nThe settings are in TP Mod Menu. Languages: English (default) and Czech, switched in TP Mod Menu, in the Settings tab.\n\nRequires TP Mod Menu, OpenWG GameFace and ModsListApi."
+      },
+      "author": "Tejren-Production",
+      "category": "ui",
+      "version": "0.1.7",
+      "gameVersion": "2.4.2.2",
+      "updated": "2026-12-30",
+      "modId": "tejren.tp_race",
+      "file": "tejren.tp_race_0.1.7.wotmod",
+      "url": "https://github.com/chone01/tp-mods/releases/download/tp-race-v0.1.7/tejren.tp_race_0.1.7.wotmod",
+      "size": 215164,
+      "sha256": "f3c0b3340b276f9d7cdb1c0f8fc0855e6fb25006b96d5705ad3b81e2d1031751",
+      "requires": [
+        "tp-mod-menu"
+      ],
+      "libs": [
+        "gameface",
+        "modsListApi"
+      ],
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/chone01/tp-mods/main/mody/tp-race/obrazky/nahled.webp?v=f435d9cd",
+          "cs": "TP Race",
+          "en": "TP Race"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/chone01/tp-mods/main/mody/tp-race/obrazky/01.webp?v=a847d94a",
+          "cs": "Panel závodu v garáži",
+          "en": "Race panel in the garage"
+        }
+      ],
+      "changes": [
+        {
+          "version": "0.1.7",
+          "cs": "- První vydání.",
+          "en": "- First release."
+        }
+      ]
     }
   ]
 }
