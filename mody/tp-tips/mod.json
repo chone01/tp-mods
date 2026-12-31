@@ -1,0 +1,34 @@
+{
+  "id": "tp-tips",
+  "title": {
+    "cs": "TP Tips",
+    "en": "TP Tips"
+  },
+  "short": {
+    "cs": "Tipy z tvých minulých bitev: mapa s místy, kde jsi umíral a kde se ti dařilo.",
+    "en": "Tips from your past battles: a map of where you died and where you did well."
+  },
+  "description": {
+    "cs": "TP Tips si pamatuje tvoje vlastní bitvy a před další bitvou na stejné mapě ti ukáže, co se ti posledně povedlo a co ne.\n\nCo umí:\n- karta při načítání a během odpočtu: mapa a nejvýš 3 krátké tipy, se začátkem bitvy zmizí\n- křížky tam, kde jsi umřel, a zelená kolečka tam, odkud jsi dal nejvíc poškození\n- zelená a červená cesta z tvých nejlepších a nejhorších bitev\n- tipy jen ze strany mapy, na které zrovna startuješ\n- historie v garáži: filtry podle tanku, strany a nejlepších nebo nejhorších bitev, podrobnosti po kliknutí na místo, srovnání s předchozími bitvami\n\nVychází jen z tvých vlastních bitev, nic o ostatních hráčích neukazuje a během bitvy neradí. Tipy se objeví od 3 bitev na mapě ze stejné strany, cesty od 6. Data zůstávají v tvém počítači. Je pro náhodné bitvy, cvičné si můžeš zapnout.\n\nHistorii v garáži otevřeš v TP Mod Menu, okna přesuneš s Ctrl a levým tlačítkem myši. Jazyk: v základu angličtina, češtinu zapneš v TP Mod Menu v záložce Settings.\n\nVyžaduje TP Mod Menu, OpenWG GameFace a ModsListApi.",
+    "en": "TP Tips remembers your own battles and, before the next one on the same map, shows you what went well and what did not.\n\nWhat it does:\n- a card on the loading screen and during the countdown: a map and at most 3 short tips, it disappears when the battle starts\n- crosses where you died and green circles where you dealt the most damage\n- a green and a red route from your best and worst battles\n- tips only from the side of the map you are starting on\n- history in the garage: filters by tank, side and best or worst battles, details when you click a place, comparison with earlier battles\n\nIt uses only your own battles, shows nothing about other players and gives no advice during the battle. Tips appear from 3 battles on a map from the same side, routes from 6. The data stays on your computer. It is made for random battles; training battles can be switched on.\n\nOpen the history from TP Mod Menu, move the windows with Ctrl and the left mouse button. Languages: English (default) and Czech, switched in TP Mod Menu, in the Settings tab.\n\nRequires TP Mod Menu, OpenWG GameFace and ModsListApi."
+  },
+  "author": "Tejren-Production",
+  "category": "ui",
+  "version": "0.1.5",
+  "gameVersion": "2.4.2.2",
+  "file": "tejren.tp_tips_0.1.5.wotmod",
+  "requires": [
+    "tp-mod-menu"
+  ],
+  "libraries": [
+    "OpenWG GameFace",
+    "ModsListApi"
+  ],
+  "images": [
+    {
+      "file": "obrazky/nahled.webp",
+      "cs": "TP Tips",
+      "en": "TP Tips"
+    }
+  ]
+}
