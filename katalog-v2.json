@@ -456,14 +456,14 @@
       },
       "author": "Tejren-Production",
       "category": "ui",
-      "version": "0.1.9",
+      "version": "0.2.0",
       "gameVersion": "2.4.2.2",
       "updated": "2026-12-31",
       "modId": "tejren.tp_tips",
-      "file": "tejren.tp_tips_0.1.9.wotmod",
-      "url": "https://github.com/chone01/tp-mods/releases/download/tp-tips-v0.1.9/tejren.tp_tips_0.1.9.wotmod",
-      "size": 98803,
-      "sha256": "ffd98a21d43ad54f19dddb95716ba5e65592d1a94093da66c05cd748fd406c9b",
+      "file": "tejren.tp_tips_0.2.0.wotmod",
+      "url": "https://github.com/chone01/tp-mods/releases/download/tp-tips-v0.2.0/tejren.tp_tips_0.2.0.wotmod",
+      "size": 102033,
+      "sha256": "7f0cd2eb5289daf8258dc8087dcf7ed63b6c8b9ff06115e83f192682b3d56a33",
       "requires": [
         "tp-mod-menu"
       ],
@@ -479,6 +479,11 @@
         }
       ],
       "changes": [
+        {
+          "version": "0.2.0",
+          "cs": "- V historii jde filtrovat podle typu tanku (LT, MT, HT, TD, SPG).\n- Karta před bitvou: když s tankem ještě nemáš 3 bitvy, počítá stejný typ tanku, a teprve potom všechny tanky.",
+          "en": "- The history can be filtered by tank type (LT, MT, HT, TD, SPG).\n- Pre-battle card: until you have 3 battles with the tank, it uses the same tank type, and only then all tanks."
+        },
         {
           "version": "0.1.9",
           "cs": "- Karta před bitvou už od první bitvy píše, že počítá všechny tvoje tanky.",
