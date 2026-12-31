@@ -1,5 +1,17 @@
 # TP Rusty Tank
 
+## 0.2.1
+
+**Česky**
+- Pavučiny se chytají na skutečný povrch tanku a schovají se, když jsou za tankem.
+- Pavučiny a rez v seznamu tanků.
+- Dny se počítají podle kalendáře, u počtu je datum poslední bitvy.
+
+**English**
+- Cobwebs attach to the real surface of the tank and hide when they are behind it.
+- Cobwebs and rust in the tank list.
+- Days are counted by calendar day, with the date of the last battle.
+
 ## 0.2.0
 
 **Česky**
