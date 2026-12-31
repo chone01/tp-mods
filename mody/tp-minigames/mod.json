@@ -9,14 +9,14 @@
     "en": "Eight small games to pass the time after your tank is destroyed."
   },
   "description": {
-    "cs": "TP MiniGames ti zkrátí čekání po zničení tanku. Malé okno v rohu, bitva a minimapa zůstávají vidět.\n\nHry: Ocelové bedny, Zásobovací konvoj, Vyšší tier, Minové pole, Střelnice, Poznej tank, Oprava pásu a Tankové pexeso.\n\nOvládání:\n- F10 (lze změnit) otevře a zavře, Esc zavře\n- po kliknutí do okna klávesy ovládají hru, po kliknutí mimo zase tank a hra se pozastaví\n- Ctrl a tažení za horní lištu okno přesune, kolečko ho zvětší nebo zmenší\n\nSamo se nikdy neotevře. V bitvě funguje jen po zničení tanku, v garáži jde vypnout. Žádnou výhodu v bitvě nedává. Jazyk: v základu angličtina, češtinu zapneš v TP Mod Menu.\n\nVyžaduje TP Mod Menu, OpenWG GameFace a ModsListApi.",
-    "en": "TP MiniGames shortens the wait after your tank is destroyed. A small window in the corner, the battle and the minimap stay visible.\n\nGames: Steel Crates, Supply Convoy, Tier Up, Minefield, Firing Range, Silhouette, Track Repair and Tank Pairs.\n\nControls:\n- F10 (can be changed) opens and closes, Esc closes\n- after clicking inside the window the keys control the game, after clicking outside they control the tank again and the game pauses\n- Ctrl and dragging the top bar moves the window, the mouse wheel resizes it\n\nIt never opens by itself. In battle it works only after your tank is destroyed, in the garage it can be switched off. It gives no advantage in battle. Languages: English (default) and Czech, switched in TP Mod Menu.\n\nRequires TP Mod Menu, OpenWG GameFace and ModsListApi."
+    "cs": "TP MiniGames ti zkrátí čekání po zničení tanku. Malé okno v rohu, bitva a minimapa zůstávají vidět.\n\nHry: Ocelové bedny, Zásobovací konvoj, Vyšší tier, Minové pole, Střelnice, Poznej tank, Oprava pásu a Tankové pexeso.\n\nOvládání:\n- po zničení tanku se ukáže sbalená lišta; drž Ctrl a klikni na ni, hry se rozbalí\n- F10 (lze změnit) rozbalí a sbalí, Esc sbalí\n- po kliknutí do okna klávesy ovládají hru, po kliknutí mimo zase tank a hra se pozastaví\n- Ctrl a tažení za lištu nebo horní okraj okna okno přesune, kolečko ho zvětší nebo zmenší\n\nHry se samy nikdy nespustí a lištu jde vypnout. V bitvě funguje jen po zničení tanku, v garáži jde vypnout. Žádnou výhodu v bitvě nedává. Jazyk: v základu angličtina, češtinu zapneš v TP Mod Menu.\n\nVyžaduje TP Mod Menu, OpenWG GameFace a ModsListApi.",
+    "en": "TP MiniGames shortens the wait after your tank is destroyed. A small window in the corner, the battle and the minimap stay visible.\n\nGames: Steel Crates, Supply Convoy, Tier Up, Minefield, Firing Range, Silhouette, Track Repair and Tank Pairs.\n\nControls:\n- after your tank is destroyed a small bar appears; hold Ctrl and click it to unfold the games\n- F10 (can be changed) unfolds and folds, Esc folds\n- after clicking inside the window the keys control the game, after clicking outside they control the tank again and the game pauses\n- Ctrl and dragging the bar or the top of the window moves the window, the mouse wheel resizes it\n\nGames never start by themselves and the bar can be switched off. In battle it works only after your tank is destroyed, in the garage it can be switched off. It gives no advantage in battle. Languages: English (default) and Czech, switched in TP Mod Menu.\n\nRequires TP Mod Menu, OpenWG GameFace and ModsListApi."
   },
   "author": "Tejren-Production",
   "category": "ui",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "gameVersion": "2.4.2.2",
-  "file": "tejren.tp_minigames_0.1.0.wotmod",
+  "file": "tejren.tp_minigames_0.1.1.wotmod",
   "requires": [
     "tp-mod-menu"
   ],
