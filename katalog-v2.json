@@ -144,14 +144,14 @@
       },
       "author": "Tejren-Production",
       "category": "ui",
-      "version": "0.1.5",
+      "version": "0.1.6",
       "gameVersion": "2.4.2.2",
       "updated": "2026-12-31",
       "modId": "tejren.tp_minigames",
-      "file": "tejren.tp_minigames_0.1.5.wotmod",
-      "url": "https://github.com/chone01/tp-mods/releases/download/tp-minigames-v0.1.5/tejren.tp_minigames_0.1.5.wotmod",
-      "size": 656172,
-      "sha256": "529de1ca78dc4de55e6b61a6eb41b0742c4b530de4b2488722dd51fb9ed01678",
+      "file": "tejren.tp_minigames_0.1.6.wotmod",
+      "url": "https://github.com/chone01/tp-mods/releases/download/tp-minigames-v0.1.6/tejren.tp_minigames_0.1.6.wotmod",
+      "size": 656253,
+      "sha256": "b54c16ae553b33b330fa98bd508c36639a9897a781e3aa0794ef0fbfad5ececd",
       "requires": [
         "tp-mod-menu"
       ],
@@ -167,6 +167,11 @@
         }
       ],
       "changes": [
+        {
+          "version": "0.1.6",
+          "cs": "- Opraveno kliknutí na úplný okraj v jedné z her a možné zaseknutí hada na plné ploše.",
+          "en": "- Fixed a click on the very edge in one of the games and a possible freeze of the snake on a full board."
+        },
         {
           "version": "0.1.5",
           "cs": "- Čtyři nové hry: Víc nebo míň, Bludiště, Nápovědy a Piškvorky.\n- Každá hra má vlastní pozadí a drobné efekty (jdou vypnout v TP Mod Menu).\n- Opravena chyba v pexesu při ovládání klávesami.",
@@ -289,14 +294,14 @@
       },
       "author": "Tejren-Production",
       "category": "ui",
-      "version": "0.3.0",
+      "version": "0.3.1",
       "gameVersion": "2.4.2.2",
-      "updated": "2026-12-29",
+      "updated": "2026-12-31",
       "modId": "tejren.tp_platoon",
-      "file": "tejren.tp_platoon_0.3.0.wotmod",
-      "url": "https://github.com/chone01/tp-mods/releases/download/tp-platoon-v0.3.0/tejren.tp_platoon_0.3.0.wotmod",
-      "size": 93919,
-      "sha256": "c820b65bfe7b003d310f83eb4f615501545cb3bc4f53677e094003cd0aa98fcb",
+      "file": "tejren.tp_platoon_0.3.1.wotmod",
+      "url": "https://github.com/chone01/tp-mods/releases/download/tp-platoon-v0.3.1/tejren.tp_platoon_0.3.1.wotmod",
+      "size": 95164,
+      "sha256": "5714bc8104f05a38a7d4edced10b1a485d98337b06dd1ed7d54937fc7898beba",
       "requires": [
         "tp-mod-menu"
       ],
@@ -332,6 +337,11 @@
         }
       ],
       "changes": [
+        {
+          "version": "0.3.1",
+          "cs": "- Chat čety už po odpojení nepřestane ukazovat zprávy.\n- Rolování v chatu už neskáče a kolečko jde správným směrem. Když čteš starší zprávy, nová tě neposune.",
+          "en": "- Platoon chat no longer stops showing messages after a disconnect.\n- Chat scrolling no longer jumps and the wheel goes the right way. A new message does not move you while you read older ones."
+        },
         {
           "version": "0.3.0",
           "cs": "- U hráče, který je v bitvě, se už neukazuje žádný tank, jen „V bitvě“.\n- Neukazuje se tank z minulé bitvy. Kdo ještě nedal Připraven, má u jména tank vybraný v garáži, pokud ho hra pošle.\n- Drobný úklid uvnitř modu; nastavení je jen v TP Mod Menu.",
@@ -375,14 +385,14 @@
       },
       "author": "Tejren-Production",
       "category": "ui",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "gameVersion": "2.4.2.2",
       "updated": "2026-12-31",
       "modId": "tejren.tp_race",
-      "file": "tejren.tp_race_0.2.0.wotmod",
-      "url": "https://github.com/chone01/tp-mods/releases/download/tp-race-v0.2.0/tejren.tp_race_0.2.0.wotmod",
-      "size": 217466,
-      "sha256": "c200b89b6771da452933fc26ad534c351a387af44d8a7f5168a23073df865662",
+      "file": "tejren.tp_race_0.2.1.wotmod",
+      "url": "https://github.com/chone01/tp-mods/releases/download/tp-race-v0.2.1/tejren.tp_race_0.2.1.wotmod",
+      "size": 217604,
+      "sha256": "d2588d2b3c5ab390e69ca92476acb90fdab938b73b47325436f42cae79d0fb35",
       "requires": [
         "tp-mod-menu"
       ],
@@ -403,6 +413,11 @@
         }
       ],
       "changes": [
+        {
+          "version": "0.2.1",
+          "cs": "- Opraveno: po odpojení chatu čety mod přestal přijímat nastavení od velitele.",
+          "en": "- Fixed: after a platoon chat disconnect the mod stopped receiving the commander’s settings."
+        },
         {
           "version": "0.2.0",
           "cs": "- Mod čeká, až si hra načte výsledky bitvy, a neplete se jí do toho.",
@@ -441,14 +456,14 @@
       },
       "author": "Tejren-Production",
       "category": "ui",
-      "version": "0.1.7",
+      "version": "0.1.8",
       "gameVersion": "2.4.2.2",
       "updated": "2026-12-31",
       "modId": "tejren.tp_tips",
-      "file": "tejren.tp_tips_0.1.7.wotmod",
-      "url": "https://github.com/chone01/tp-mods/releases/download/tp-tips-v0.1.7/tejren.tp_tips_0.1.7.wotmod",
-      "size": 96777,
-      "sha256": "87dd21ac06d0b408335727ca574675768a71e552b97c46dab1ba1f9a8d20476c",
+      "file": "tejren.tp_tips_0.1.8.wotmod",
+      "url": "https://github.com/chone01/tp-mods/releases/download/tp-tips-v0.1.8/tejren.tp_tips_0.1.8.wotmod",
+      "size": 98736,
+      "sha256": "8e95f9922a9413c3238d431f8f86692b53b30425ed0c106eaf4934d23debdcbb",
       "requires": [
         "tp-mod-menu"
       ],
@@ -464,6 +479,11 @@
         }
       ],
       "changes": [
+        {
+          "version": "0.1.8",
+          "cs": "- Rozehraná bitva se průběžně ukládá, takže se neztratí, když hra spadne.",
+          "en": "- The battle in progress is saved as you play, so it is not lost if the game crashes."
+        },
         {
           "version": "0.1.7",
           "cs": "- Mod čeká, až si hra načte výsledky bitvy, a neplete se jí do toho.",
