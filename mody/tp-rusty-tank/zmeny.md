@@ -1,5 +1,15 @@
 # TP Rusty Tank
 
+## 0.2.2
+
+**Česky**
+- Pavučiny na tanku už tak snadno nemizí.
+- Jsou o něco výraznější.
+
+**English**
+- Cobwebs on the tank no longer disappear so easily.
+- They are a little more visible.
+
 ## 0.2.1
 
 **Česky**

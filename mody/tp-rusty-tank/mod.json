@@ -14,9 +14,9 @@
   },
   "author": "Tejren-Production",
   "category": "ui",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "gameVersion": "2.4.2.2",
-  "file": "tejren.tp_rusty_tank_0.2.1.wotmod",
+  "file": "tejren.tp_rusty_tank_0.2.2.wotmod",
   "requires": [
     "tp-mod-menu"
   ],
