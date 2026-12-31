@@ -1,5 +1,15 @@
 # TP Platoon
 
+## 0.3.1
+
+**Česky**
+- Chat čety už po odpojení nepřestane ukazovat zprávy.
+- Rolování v chatu už neskáče a kolečko jde správným směrem. Když čteš starší zprávy, nová tě neposune.
+
+**English**
+- Platoon chat no longer stops showing messages after a disconnect.
+- Chat scrolling no longer jumps and the wheel goes the right way. A new message does not move you while you read older ones.
+
 ## 0.3.0
 
 **Česky**

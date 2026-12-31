@@ -1,5 +1,13 @@
 # TP Race
 
+## 0.2.1
+
+**Česky**
+- Opraveno: po odpojení chatu čety mod přestal přijímat nastavení od velitele.
+
+**English**
+- Fixed: after a platoon chat disconnect the mod stopped receiving the commander’s settings.
+
 ## 0.2.0
 
 **Česky**

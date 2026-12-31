@@ -1,5 +1,13 @@
 # TP Tips
 
+## 0.1.8
+
+**Česky**
+- Rozehraná bitva se průběžně ukládá, takže se neztratí, když hra spadne.
+
+**English**
+- The battle in progress is saved as you play, so it is not lost if the game crashes.
+
 ## 0.1.7
 
 **Česky**

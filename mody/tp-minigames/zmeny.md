@@ -1,5 +1,13 @@
 # TP MiniGames
 
+## 0.1.6
+
+**Česky**
+- Opraveno kliknutí na úplný okraj v jedné z her a možné zaseknutí hada na plné ploše.
+
+**English**
+- Fixed a click on the very edge in one of the games and a possible freeze of the snake on a full board.
+
 ## 0.1.5
 
 **Česky**
