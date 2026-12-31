@@ -1,5 +1,13 @@
 # TP Race
 
+## 0.2.0
+
+**Česky**
+- Mod čeká, až si hra načte výsledky bitvy, a neplete se jí do toho.
+
+**English**
+- The mod waits for the game to load the battle results and stays out of its way.
+
 ## 0.1.9
 
 **Česky**
