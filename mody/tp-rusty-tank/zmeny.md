@@ -1,5 +1,15 @@
 # TP Rusty Tank
 
+## 0.3.0
+
+**Česky**
+- Pavučiny se nově lepí přímo na model tanku, takže drží i na 3D stylech.
+- V nastavení jde přepnout zpátky na starý způsob.
+
+**English**
+- Webs are now applied directly to the tank model, so they also stick to 3D styles.
+- You can switch back to the old way in the settings.
+
 ## 0.2.2
 
 **Česky**
