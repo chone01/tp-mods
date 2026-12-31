@@ -1,5 +1,15 @@
 # TP Tips
 
+## 0.1.6
+
+**Česky**
+- Na výsledek bitvy (výhra nebo prohra) mod čeká až 24 hodin místo 3.
+- Do logu hry zapisuje, proč se výsledek nepodařilo načíst.
+
+**English**
+- The mod now waits up to 24 hours (was 3) for a battle result (win or loss).
+- It writes to the game log why a result could not be loaded.
+
 ## 0.1.5
 
 **Česky**
