@@ -360,19 +360,19 @@
         "en": "A points race in your platoon: who collects more for damage, assistance and more."
       },
       "description": {
-        "cs": "TP Race je zábavný závod v četě. Každý hráč sbírá body z bitev a panel v garáži i v bitvě ukazuje, kdo vede.\n\nCo umí:\n- v základu 1 bod za 1 000 poškození\n- volitelně body za asistenci, kombinované poškození, zničené tanky, výhru a přežití\n- konec závodu tlačítkem, po počtu bitev nebo na cílový počet bodů\n- velitel čety pošle bodování do chatu čety, parťáci s modem ho uvidí a můžou si ho převzít\n- tři vzhledy panelu, nastavitelná velikost a průhlednost, přesun s Ctrl a levým tlačítkem myši\n- přepínač pro cvičné bitvy\n\nBody parťáků se přičtou po bitvě. Aby je viděli všichni, musí mít mod každý z čety. Je dělaný pro náhodné a cvičné bitvy. Kdo odejde z čety, přijde o body.\n\nNastavení najdeš v TP Mod Menu. Jazyk: v základu angličtina, češtinu zapneš v TP Mod Menu v záložce Settings.\n\nVyžaduje TP Mod Menu, OpenWG GameFace a ModsListApi.",
-        "en": "TP Race is a fun race inside your platoon. Every player collects points from battles and a panel in the garage and in battle shows who is leading.\n\nWhat it does:\n- by default 1 point for 1,000 damage\n- optional points for assistance, combined damage, destroyed tanks, a win and survival\n- the race ends by button, after a number of battles or at a points target\n- the platoon commander sends the scoring to the platoon chat; mates with the mod see it and can copy it\n- three panel styles, adjustable size and transparency, move it with Ctrl and the left mouse button\n- a switch for training battles\n\nMates' points are added after the battle. To see the panel, everyone in the platoon needs the mod. It is made for random and training battles. Leaving the platoon wipes that player's points.\n\nThe settings are in TP Mod Menu. Languages: English (default) and Czech, switched in TP Mod Menu, in the Settings tab.\n\nRequires TP Mod Menu, OpenWG GameFace and ModsListApi."
+        "cs": "TP Race je zábavný závod v četě. Každý hráč sbírá body z bitev a panel v garáži i v bitvě ukazuje, kdo vede.\n\nCo umí:\n- v základu 1 bod za 1 000 poškození\n- volitelně body za asistenci, kombinované poškození, zničené tanky, výhru a přežití\n- konec závodu tlačítkem, po počtu bitev nebo na cílový počet bodů\n- velitel čety pošle bodování do chatu čety, parťáci s modem ho uvidí a můžou si ho převzít\n- tři vzhledy panelu, nastavitelná velikost a průhlednost, přesun s Ctrl a levým tlačítkem myši\n- přepínač pro cvičné bitvy\n\nBody parťáků se přičtou po bitvě. Aby je viděli všichni, musí mít mod každý z čety. Je dělaný pro náhodné a cvičné bitvy. Kdo odejde z čety a do 15 minut se nevrátí, přijde o body (čas jde nastavit od 1 do 60 minut).\n\nNastavení najdeš v TP Mod Menu. Jazyk: v základu angličtina, češtinu zapneš v TP Mod Menu v záložce Settings.\n\nVyžaduje TP Mod Menu, OpenWG GameFace a ModsListApi.",
+        "en": "TP Race is a fun race inside your platoon. Every player collects points from battles and a panel in the garage and in battle shows who is leading.\n\nWhat it does:\n- by default 1 point for 1,000 damage\n- optional points for assistance, combined damage, destroyed tanks, a win and survival\n- the race ends by button, after a number of battles or at a points target\n- the platoon commander sends the scoring to the platoon chat; mates with the mod see it and can copy it\n- three panel styles, adjustable size and transparency, move it with Ctrl and the left mouse button\n- a switch for training battles\n\nMates' points are added after the battle. To see the panel, everyone in the platoon needs the mod. It is made for random and training battles. A player who leaves the platoon and does not return within 15 minutes loses the points (adjustable from 1 to 60 minutes).\n\nThe settings are in TP Mod Menu. Languages: English (default) and Czech, switched in TP Mod Menu, in the Settings tab.\n\nRequires TP Mod Menu, OpenWG GameFace and ModsListApi."
       },
       "author": "Tejren-Production",
       "category": "ui",
-      "version": "0.1.8",
+      "version": "0.1.9",
       "gameVersion": "2.4.2.2",
       "updated": "2026-12-31",
       "modId": "tejren.tp_race",
-      "file": "tejren.tp_race_0.1.8.wotmod",
-      "url": "https://github.com/chone01/tp-mods/releases/download/tp-race-v0.1.8/tejren.tp_race_0.1.8.wotmod",
-      "size": 215197,
-      "sha256": "5e2a291a97a3ff8bd40542265456a095e728d27103b89172c7fd4ce8dae27aba",
+      "file": "tejren.tp_race_0.1.9.wotmod",
+      "url": "https://github.com/chone01/tp-mods/releases/download/tp-race-v0.1.9/tejren.tp_race_0.1.9.wotmod",
+      "size": 215828,
+      "sha256": "57ca6ac4f93f4fa2236486465b2bf796a6e1f58e8c676a33b50c30ef80431cb2",
       "requires": [
         "tp-mod-menu"
       ],
@@ -393,6 +393,11 @@
         }
       ],
       "changes": [
+        {
+          "version": "0.1.9",
+          "cs": "- Po odchodu z čety se body hned nesmažou, drží se 15 minut.\n- Čas jde nastavit v TP Mod Menu (1 až 60 minut).",
+          "en": "- Points are no longer wiped right after leaving the platoon, they are kept for 15 minutes.\n- The time can be set in TP Mod Menu (1 to 60 minutes)."
+        },
         {
           "version": "0.1.8",
           "cs": "- Přepínač „Zničené tanky“ je teď vidět hned nad body za tank.",
