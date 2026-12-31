@@ -139,19 +139,19 @@
         "en": "Eight small games to pass the time after your tank is destroyed."
       },
       "description": {
-        "cs": "TP MiniGames ti zkrátí čekání po zničení tanku. Malé okno v rohu, bitva a minimapa zůstávají vidět.\n\nV Poznej tank hádáš i alfu děl.\n\nHry: Ocelové bedny, Zásobovací konvoj, Vyšší tier, Minové pole, Střelnice, Poznej tank, Oprava pásu a Tankové pexeso.\n\nOvládání:\n- po zničení tanku se ukáže sbalená lišta; drž Ctrl a klikni na ni, hry se rozbalí\n- F10 (lze změnit) rozbalí a sbalí, Esc sbalí\n- po kliknutí do okna klávesy ovládají hru, po kliknutí mimo zase tank a hra se pozastaví\n- Ctrl a tažení za lištu nebo horní okraj okna okno přesune, kolečko ho zvětší nebo zmenší\n\nHry se samy nikdy nespustí a lištu jde vypnout. V bitvě funguje jen po zničení tanku, v garáži jde vypnout. Žádnou výhodu v bitvě nedává. Jazyk: v základu angličtina, češtinu zapneš v TP Mod Menu.\n\nVyžaduje TP Mod Menu, OpenWG GameFace a ModsListApi.",
-        "en": "TP MiniGames shortens the wait after your tank is destroyed. A small window in the corner, the battle and the minimap stay visible.\n\nIn Silhouette you also guess the alpha damage of guns.\n\nGames: Steel Crates, Supply Convoy, Tier Up, Minefield, Firing Range, Silhouette, Track Repair and Tank Pairs.\n\nControls:\n- after your tank is destroyed a small bar appears; hold Ctrl and click it to unfold the games\n- F10 (can be changed) unfolds and folds, Esc folds\n- after clicking inside the window the keys control the game, after clicking outside they control the tank again and the game pauses\n- Ctrl and dragging the bar or the top of the window moves the window, the mouse wheel resizes it\n\nGames never start by themselves and the bar can be switched off. In battle it works only after your tank is destroyed, in the garage it can be switched off. It gives no advantage in battle. Languages: English (default) and Czech, switched in TP Mod Menu.\n\nRequires TP Mod Menu, OpenWG GameFace and ModsListApi."
+        "cs": "TP MiniGames ti zkrátí čekání po zničení tanku. Malé okno v rohu, bitva a minimapa zůstávají vidět.\n\nV Poznej tank hádáš i alfu děl.\n\nHry: Ocelové bedny, Zásobovací konvoj, Vyšší tier, Minové pole, Střelnice, Poznej tank, Oprava pásu a Tankové pexeso.\n\nOvládání:\n- po zničení tanku se ukáže sbalená lišta; stiskni F10 (nebo drž Ctrl a klikni na ni), hry se rozbalí\n- F10 (lze změnit) rozbalí a sbalí, Esc sbalí\n- rozbalené hry mají kurzor samy, Ctrl držet nemusíš; klik mimo okno hry sbalí a zase ovládáš WoT\n- Ctrl a tažení za lištu nebo horní okraj okna okno přesune, kolečko ho zvětší nebo zmenší\n\nHry se samy nikdy nespustí a lištu jde vypnout. V bitvě funguje jen po zničení tanku, v garáži jde vypnout. Žádnou výhodu v bitvě nedává. Jazyk: v základu angličtina, češtinu zapneš v TP Mod Menu.\n\nVyžaduje TP Mod Menu, OpenWG GameFace a ModsListApi.",
+        "en": "TP MiniGames shortens the wait after your tank is destroyed. A small window in the corner, the battle and the minimap stay visible.\n\nIn Silhouette you also guess the alpha damage of guns.\n\nGames: Steel Crates, Supply Convoy, Tier Up, Minefield, Firing Range, Silhouette, Track Repair and Tank Pairs.\n\nControls:\n- after your tank is destroyed a small bar appears; press F10 (or hold Ctrl and click it) to unfold the games\n- F10 (can be changed) unfolds and folds, Esc folds\n- open games show the cursor by themselves, no need to hold Ctrl; a click outside folds them and you control WoT again\n- Ctrl and dragging the bar or the top of the window moves the window, the mouse wheel resizes it\n\nGames never start by themselves and the bar can be switched off. In battle it works only after your tank is destroyed, in the garage it can be switched off. It gives no advantage in battle. Languages: English (default) and Czech, switched in TP Mod Menu.\n\nRequires TP Mod Menu, OpenWG GameFace and ModsListApi."
       },
       "author": "Tejren-Production",
       "category": "ui",
-      "version": "0.1.2",
+      "version": "0.1.3",
       "gameVersion": "2.4.2.2",
       "updated": "2026-12-31",
       "modId": "tejren.tp_minigames",
-      "file": "tejren.tp_minigames_0.1.2.wotmod",
-      "url": "https://github.com/chone01/tp-mods/releases/download/tp-minigames-v0.1.2/tejren.tp_minigames_0.1.2.wotmod",
-      "size": 83131,
-      "sha256": "f332ecec84aa2daeb5af9bd6b3cb108946affdefd2afa378e39dabf805fda89d",
+      "file": "tejren.tp_minigames_0.1.3.wotmod",
+      "url": "https://github.com/chone01/tp-mods/releases/download/tp-minigames-v0.1.3/tejren.tp_minigames_0.1.3.wotmod",
+      "size": 84416,
+      "sha256": "5a3e6ddba5ecce89b7bf17a2c53863d51b5322b84ae967a6e661f6a6683c012a",
       "requires": [
         "tp-mod-menu"
       ],
@@ -167,6 +167,11 @@
         }
       ],
       "changes": [
+        {
+          "version": "0.1.3",
+          "cs": "- Rozbalené hry ukážou kurzor samy, Ctrl už držet nemusíš.\n- Klik mimo okno hry sbalí a zase ovládáš WoT.",
+          "en": "- Open games show the cursor by themselves, no need to hold Ctrl.\n- A click outside folds the games and you control WoT again."
+        },
         {
           "version": "0.1.2",
           "cs": "- Poznej tank má nové otázky: jakou má dělo tanku alfu.",
