@@ -1,5 +1,15 @@
 # TP Tips
 
+## 0.2.0
+
+**Česky**
+- V historii jde filtrovat podle typu tanku (LT, MT, HT, TD, SPG).
+- Karta před bitvou: když s tankem ještě nemáš 3 bitvy, počítá stejný typ tanku, a teprve potom všechny tanky.
+
+**English**
+- The history can be filtered by tank type (LT, MT, HT, TD, SPG).
+- Pre-battle card: until you have 3 battles with the tank, it uses the same tank type, and only then all tanks.
+
 ## 0.1.9
 
 **Česky**
