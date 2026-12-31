@@ -1,5 +1,15 @@
 # TP MiniGames
 
+## 0.1.3
+
+**Česky**
+- Rozbalené hry ukážou kurzor samy, Ctrl už držet nemusíš.
+- Klik mimo okno hry sbalí a zase ovládáš WoT.
+
+**English**
+- Open games show the cursor by themselves, no need to hold Ctrl.
+- A click outside folds the games and you control WoT again.
+
 ## 0.1.2
 
 **Česky**
