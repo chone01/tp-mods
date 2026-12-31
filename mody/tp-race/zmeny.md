@@ -1,5 +1,15 @@
 # TP Race
 
+## 0.1.9
+
+**Česky**
+- Po odchodu z čety se body hned nesmažou, drží se 15 minut.
+- Čas jde nastavit v TP Mod Menu (1 až 60 minut).
+
+**English**
+- Points are no longer wiped right after leaving the platoon, they are kept for 15 minutes.
+- The time can be set in TP Mod Menu (1 to 60 minutes).
+
 ## 0.1.8
 
 **Česky**
