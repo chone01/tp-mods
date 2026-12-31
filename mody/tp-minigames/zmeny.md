@@ -1,5 +1,15 @@
 # TP MiniGames
 
+## 0.1.4
+
+**Česky**
+- Had projede zdí na druhou stranu.
+- V Poznej tank je mnohem víc tanků a otázky se tolik neopakují.
+
+**English**
+- The snake goes through walls to the other side.
+- Silhouette has many more tanks and questions repeat much less.
+
 ## 0.1.3
 
 **Česky**
