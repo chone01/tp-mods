@@ -1,5 +1,15 @@
 # TP Rusty Tank
 
+## 0.2.0
+
+**Česky**
+- Víc vzorů pavučin (16) ve dvojnásobném rozlišení, přibyla visící vlákna a chuchvalce.
+- Nové nastavení kvality pavučin: nízká, střední a vysoká.
+
+**English**
+- More web patterns (16) at twice the resolution, plus hanging threads and dusty tufts.
+- New web quality setting: low, medium and high.
+
 ## 0.1.0
 
 **Česky**
