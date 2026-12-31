@@ -83,19 +83,19 @@
         "en": "Marks of Excellence progress in battle and in the garage, plus the WNX of the current battle."
       },
       "description": {
-        "cs": "TP Marks ukazuje tvůj postup k pruhům na hlavni v bitvě i v garáži a WNX právě hrané bitvy.\n\nCo umí:\n- v bitvě panel s procenty a jejich změnou, poškozením s asistencí (spot, pásy, omráčení) a tvým průměrem\n- v garáži panel u vybraného tanku s tím, o kolik musí stoupnout průměr na další pruh\n- procenta na dlaždicích tanků v garáži\n- WNX bitvy jako samostatný panel (očekávané hodnoty tanků z tomato.gg)\n- několik vzhledů panelů s náhledem, nastavitelná velikost a průhlednost\n- panely v bitvě přesuneš s Ctrl a levým tlačítkem myši\n- každou část jde vypnout\n\nNastavení najdeš v TP Mod Menu. Jazyk: v základu angličtina, češtinu zapneš v TP Mod Menu v záložce Settings.\n\nHranice pruhů se stahují z Wargaming API, odhad po bitvě je přibližný.\n\nVyžaduje TP Mod Menu, OpenWG GameFace a ModsListApi.",
-        "en": "TP Marks shows your Marks of Excellence progress in battle and in the garage, plus the WNX of the battle you are playing.\n\nWhat it does:\n- in battle, a panel with your percentage and its change, damage with assistance (spotting, tracking, stun) and your average\n- in the garage, a panel for the selected tank showing how much your average has to rise for the next mark\n- percentages on the tank tiles in the garage\n- battle WNX as a separate panel (expected tank values from tomato.gg)\n- several panel styles with previews, adjustable size and transparency\n- move the battle panels with Ctrl and the left mouse button\n- every part can be switched off\n\nThe settings are in TP Mod Menu. Languages: English (default) and Czech, switched in TP Mod Menu, in the Settings tab.\n\nMark thresholds are downloaded from the Wargaming API; the estimate after a battle is approximate.\n\nRequires TP Mod Menu, OpenWG GameFace and ModsListApi."
+        "cs": "TP Marks ukazuje tvůj postup k pruhům na hlavni v bitvě i v garáži a WNX právě hrané bitvy.\n\nCo umí:\n- v bitvě panel s procenty a jejich změnou, poškozením s asistencí (spot, pásy, omráčení) a tvým průměrem\n- v garáži panel u vybraného tanku s tím, o kolik musí stoupnout průměr na další pruh\n- procenta na dlaždicích tanků v garáži\n- WNX bitvy jako samostatný panel (očekávané hodnoty tanků z tomato.gg)\n- několik vzhledů panelů s náhledem, nastavitelná velikost a průhlednost\n- panely v bitvě přesuneš s Ctrl a levým tlačítkem myši, kolečkem při tom změníš jejich velikost\n- každou část jde vypnout\n\nNastavení najdeš v TP Mod Menu. Jazyk: v základu angličtina, češtinu zapneš v TP Mod Menu v záložce Settings.\n\nHranice pruhů se stahují z Wargaming API, odhad po bitvě je přibližný.\n\nVyžaduje TP Mod Menu, OpenWG GameFace a ModsListApi.",
+        "en": "TP Marks shows your Marks of Excellence progress in battle and in the garage, plus the WNX of the battle you are playing.\n\nWhat it does:\n- in battle, a panel with your percentage and its change, damage with assistance (spotting, tracking, stun) and your average\n- in the garage, a panel for the selected tank showing how much your average has to rise for the next mark\n- percentages on the tank tiles in the garage\n- battle WNX as a separate panel (expected tank values from tomato.gg)\n- several panel styles with previews, adjustable size and transparency\n- move the battle panels with Ctrl and the left mouse button, and change their size with the mouse wheel while holding them\n- every part can be switched off\n\nThe settings are in TP Mod Menu. Languages: English (default) and Czech, switched in TP Mod Menu, in the Settings tab.\n\nMark thresholds are downloaded from the Wargaming API; the estimate after a battle is approximate.\n\nRequires TP Mod Menu, OpenWG GameFace and ModsListApi."
       },
       "author": "Tejren-Production",
       "category": "ui",
-      "version": "0.3.3",
+      "version": "0.3.4",
       "gameVersion": "2.4.2.2",
-      "updated": "2026-12-29",
+      "updated": "2026-12-31",
       "modId": "tejren.tp_marks",
-      "file": "tejren.tp_marks_0.3.3.wotmod",
-      "url": "https://github.com/chone01/tp-mods/releases/download/tp-marks-v0.3.3/tejren.tp_marks_0.3.3.wotmod",
-      "size": 1816301,
-      "sha256": "37be563316f159e685e11678acee9a9adccbf263db4a9d5f1192a221a5d83551",
+      "file": "tejren.tp_marks_0.3.4.wotmod",
+      "url": "https://github.com/chone01/tp-mods/releases/download/tp-marks-v0.3.4/tejren.tp_marks_0.3.4.wotmod",
+      "size": 1807256,
+      "sha256": "09e54edcdee8292b93db88fa240f2479a3f0eb1912e912bf3ce8f3fea21d8805",
       "requires": [
         "tp-mod-menu"
       ],
@@ -121,6 +121,11 @@
         }
       ],
       "changes": [
+        {
+          "version": "0.3.4",
+          "cs": "- Velikost panelů v bitvě změníš kolečkem myši, když je držíš s Ctrl a levým tlačítkem.",
+          "en": "- Change the size of the battle panels with the mouse wheel while holding them with Ctrl and the left button."
+        },
         {
           "version": "0.3.3",
           "cs": "- První vydání.",
@@ -451,19 +456,19 @@
         "en": "Cobwebs in the garage on tanks you have not played for a long time."
       },
       "description": {
-        "cs": "TP Rusty Tank dá pavučiny na tank v garáži, když jsi na něm dlouho nehrál. Na první pohled vidíš, které tanky zanedbáváš. Po odehrané bitvě pavučiny zmizí.\n\nCo umí:\n- tři stupně: po 7, 14 a 30 dnech bez bitvy (dny si nastavíš)\n- pavučiny na kolech, pásech, korbě, věži a pod hlavní, drží na tanku i při otáčení kamery\n- 16 vzorů pavučin: závěsy, pavučiny v kolech, visící vlákna a chuchvalce\n- kvalita v nastavení: nízká pro slabší PC, střední (v základu) a vysoká\n- nad tankem nápis, kolik dní jsi na něm nehrál\n- řídí se datem poslední bitvy, které si hra sama pamatuje, takže funguje hned\n- ukázka v nastavení, abys pavučiny viděl na kterémkoli tanku\n\nJe to první verze. Pavučiny se kreslí přes obraz garáže podle rozměrů tanku, takže na některém tanku nemusí sedět přesně. Na tanku, na kterém jsi ještě nehrál, pavučiny nejsou. Do hry ani do tanku nic nezapisuje a v bitvě nedělá nic.\n\nNastavení je v TP Mod Menu. Jazyk: v základu angličtina, češtinu zapneš v TP Mod Menu.\n\nVyžaduje TP Mod Menu a OpenWG GameFace.",
-        "en": "TP Rusty Tank puts cobwebs on a tank in the garage when you have not played it for a long time. You see at a glance which tanks you neglect. After a battle the cobwebs are gone.\n\nWhat it does:\n- three stages: after 7, 14 and 30 days without a battle (you can change the days)\n- cobwebs on wheels, tracks, hull, turret and under the gun, they stay on the tank when you turn the camera\n- 16 web patterns: drapes, webs in the wheels, hanging threads and dusty tufts\n- quality setting: low for weaker PCs, medium (default) and high\n- a label above the tank with the number of days since you played it\n- it uses the last battle date the game itself keeps, so it works right away\n- a preview in the settings, so you can see the cobwebs on any tank\n\nThis is the first version. The cobwebs are drawn over the garage picture based on the size of the tank, so on some tanks they may not fit exactly. A tank you have never played has no cobwebs. It writes nothing into the game or the tank and does nothing in battle.\n\nSettings are in TP Mod Menu. Languages: English (default) and Czech, switched in TP Mod Menu.\n\nRequires TP Mod Menu and OpenWG GameFace."
+        "cs": "TP Rusty Tank dá pavučiny na tank v garáži, když jsi na něm dlouho nehrál. Na první pohled vidíš, které tanky zanedbáváš. Po odehrané bitvě pavučiny zmizí.\n\nCo umí:\n- tři stupně: po 7, 14 a 30 dnech bez bitvy (dny si nastavíš)\n- pavučiny na kolech, pásech, korbě, věži a pod hlavní, drží na tanku i při otáčení kamery\n- 16 vzorů pavučin: závěsy, pavučiny v kolech, visící vlákna a chuchvalce\n- kvalita v nastavení: nízká pro slabší PC, střední (v základu) a vysoká\n- pavučiny i v seznamu tanků, po 30 dnech s rzí; po najetí myší počet dní\n- nad tankem nápis, kolik dní jsi na něm nehrál a od kterého data\n- řídí se datem poslední bitvy, které si hra sama pamatuje, takže funguje hned\n- ukázka v nastavení, abys pavučiny viděl na kterémkoli tanku\n\nJe to první verze. Pavučiny se kreslí přes obraz garáže a chytají se na povrch tanku. Na maskovacích sítích a větvích sedět nemusí. Na tanku, na kterém jsi ještě nehrál, pavučiny nejsou. Do hry ani do tanku nic nezapisuje a v bitvě nedělá nic.\n\nNastavení je v TP Mod Menu. Jazyk: v základu angličtina, češtinu zapneš v TP Mod Menu.\n\nVyžaduje TP Mod Menu a OpenWG GameFace.",
+        "en": "TP Rusty Tank puts cobwebs on a tank in the garage when you have not played it for a long time. You see at a glance which tanks you neglect. After a battle the cobwebs are gone.\n\nWhat it does:\n- three stages: after 7, 14 and 30 days without a battle (you can change the days)\n- cobwebs on wheels, tracks, hull, turret and under the gun, they stay on the tank when you turn the camera\n- 16 web patterns: drapes, webs in the wheels, hanging threads and dusty tufts\n- quality setting: low for weaker PCs, medium (default) and high\n- cobwebs in the tank list too, with rust after 30 days; hover to see the days\n- a label above the tank with the number of days since you played it and the date\n- it uses the last battle date the game itself keeps, so it works right away\n- a preview in the settings, so you can see the cobwebs on any tank\n\nThis is the first version. The cobwebs are drawn over the garage picture and attach to the surface of the tank. They may not fit camouflage nets and branches. A tank you have never played has no cobwebs. It writes nothing into the game or the tank and does nothing in battle.\n\nSettings are in TP Mod Menu. Languages: English (default) and Czech, switched in TP Mod Menu.\n\nRequires TP Mod Menu and OpenWG GameFace."
       },
       "author": "Tejren-Production",
       "category": "ui",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "gameVersion": "2.4.2.2",
       "updated": "2026-12-31",
       "modId": "tejren.tp_rusty_tank",
-      "file": "tejren.tp_rusty_tank_0.2.0.wotmod",
-      "url": "https://github.com/chone01/tp-mods/releases/download/tp-rusty-tank-v0.2.0/tejren.tp_rusty_tank_0.2.0.wotmod",
-      "size": 6155076,
-      "sha256": "d33aef08d0de0c547c1bac5cb0c1ee52c3e3161efa55eefea955c8a30fa8d3f8",
+      "file": "tejren.tp_rusty_tank_0.2.1.wotmod",
+      "url": "https://github.com/chone01/tp-mods/releases/download/tp-rusty-tank-v0.2.1/tejren.tp_rusty_tank_0.2.1.wotmod",
+      "size": 6168037,
+      "sha256": "6194317ac8708b2b5596d852f5054ac8c4894c707aea7e5848acec5a7925fac4",
       "requires": [
         "tp-mod-menu"
       ],
@@ -478,6 +483,11 @@
         }
       ],
       "changes": [
+        {
+          "version": "0.2.1",
+          "cs": "- Pavučiny se chytají na skutečný povrch tanku a schovají se, když jsou za tankem.\n- Pavučiny a rez v seznamu tanků.\n- Dny se počítají podle kalendáře, u počtu je datum poslední bitvy.",
+          "en": "- Cobwebs attach to the real surface of the tank and hide when they are behind it.\n- Cobwebs and rust in the tank list.\n- Days are counted by calendar day, with the date of the last battle."
+        },
         {
           "version": "0.2.0",
           "cs": "- Víc vzorů pavučin (16) ve dvojnásobném rozlišení, přibyla visící vlákna a chuchvalce.\n- Nové nastavení kvality pavučin: nízká, střední a vysoká.",
