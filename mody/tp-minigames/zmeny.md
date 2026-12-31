@@ -1,5 +1,17 @@
 # TP MiniGames
 
+## 0.1.5
+
+**Česky**
+- Čtyři nové hry: Víc nebo míň, Bludiště, Nápovědy a Piškvorky.
+- Každá hra má vlastní pozadí a drobné efekty (jdou vypnout v TP Mod Menu).
+- Opravena chyba v pexesu při ovládání klávesami.
+
+**English**
+- Four new games: More or Less, Maze, Tank Clues and Five in a Row.
+- Every game has its own background and small effects (can be switched off in TP Mod Menu).
+- Fixed a keyboard bug in Tank Pairs.
+
 ## 0.1.4
 
 **Česky**
