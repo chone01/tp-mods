@@ -456,14 +456,14 @@
       },
       "author": "Tejren-Production",
       "category": "ui",
-      "version": "0.1.8",
+      "version": "0.1.9",
       "gameVersion": "2.4.2.2",
       "updated": "2026-12-31",
       "modId": "tejren.tp_tips",
-      "file": "tejren.tp_tips_0.1.8.wotmod",
-      "url": "https://github.com/chone01/tp-mods/releases/download/tp-tips-v0.1.8/tejren.tp_tips_0.1.8.wotmod",
-      "size": 98736,
-      "sha256": "8e95f9922a9413c3238d431f8f86692b53b30425ed0c106eaf4934d23debdcbb",
+      "file": "tejren.tp_tips_0.1.9.wotmod",
+      "url": "https://github.com/chone01/tp-mods/releases/download/tp-tips-v0.1.9/tejren.tp_tips_0.1.9.wotmod",
+      "size": 98803,
+      "sha256": "ffd98a21d43ad54f19dddb95716ba5e65592d1a94093da66c05cd748fd406c9b",
       "requires": [
         "tp-mod-menu"
       ],
@@ -479,6 +479,11 @@
         }
       ],
       "changes": [
+        {
+          "version": "0.1.9",
+          "cs": "- Karta před bitvou už od první bitvy píše, že počítá všechny tvoje tanky.",
+          "en": "- The pre-battle card now says from the first battle that it counts all your tanks."
+        },
         {
           "version": "0.1.8",
           "cs": "- Rozehraná bitva se průběžně ukládá, takže se neztratí, když hra spadne.",
