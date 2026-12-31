@@ -1,5 +1,13 @@
 # TP Tips
 
+## 0.1.9
+
+**Česky**
+- Karta před bitvou už od první bitvy píše, že počítá všechny tvoje tanky.
+
+**English**
+- The pre-battle card now says from the first battle that it counts all your tanks.
+
 ## 0.1.8
 
 **Česky**
