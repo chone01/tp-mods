@@ -1,5 +1,13 @@
 # TP MiniGames
 
+## 0.1.2
+
+**Česky**
+- Poznej tank má nové otázky: jakou má dělo tanku alfu.
+
+**English**
+- Silhouette has new questions: the alpha damage of a tank's gun.
+
 ## 0.1.1
 
 **Česky**
