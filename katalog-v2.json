@@ -304,14 +304,14 @@
       },
       "author": "Tejren-Production",
       "category": "ui",
-      "version": "0.1.7",
+      "version": "0.1.8",
       "gameVersion": "2.4.2.2",
-      "updated": "2026-12-30",
+      "updated": "2026-12-31",
       "modId": "tejren.tp_race",
-      "file": "tejren.tp_race_0.1.7.wotmod",
-      "url": "https://github.com/chone01/tp-mods/releases/download/tp-race-v0.1.7/tejren.tp_race_0.1.7.wotmod",
-      "size": 215164,
-      "sha256": "f3c0b3340b276f9d7cdb1c0f8fc0855e6fb25006b96d5705ad3b81e2d1031751",
+      "file": "tejren.tp_race_0.1.8.wotmod",
+      "url": "https://github.com/chone01/tp-mods/releases/download/tp-race-v0.1.8/tejren.tp_race_0.1.8.wotmod",
+      "size": 215197,
+      "sha256": "5e2a291a97a3ff8bd40542265456a095e728d27103b89172c7fd4ce8dae27aba",
       "requires": [
         "tp-mod-menu"
       ],
@@ -332,6 +332,11 @@
         }
       ],
       "changes": [
+        {
+          "version": "0.1.8",
+          "cs": "- Přepínač „Zničené tanky“ je teď vidět hned nad body za tank.",
+          "en": "- The “Destroyed tanks” switch is now visible right above the points per tank."
+        },
         {
           "version": "0.1.7",
           "cs": "- První vydání.",
@@ -355,14 +360,14 @@
       },
       "author": "Tejren-Production",
       "category": "ui",
-      "version": "0.1.5",
+      "version": "0.1.6",
       "gameVersion": "2.4.2.2",
       "updated": "2026-12-31",
       "modId": "tejren.tp_tips",
-      "file": "tejren.tp_tips_0.1.5.wotmod",
-      "url": "https://github.com/chone01/tp-mods/releases/download/tp-tips-v0.1.5/tejren.tp_tips_0.1.5.wotmod",
-      "size": 94983,
-      "sha256": "cecd44f3f78b4c23724aec6243d3cc20d2f4fef4e7b364e368dab00ad0c8f472",
+      "file": "tejren.tp_tips_0.1.6.wotmod",
+      "url": "https://github.com/chone01/tp-mods/releases/download/tp-tips-v0.1.6/tejren.tp_tips_0.1.6.wotmod",
+      "size": 95128,
+      "sha256": "d33eff013aafe8a1724350fef683cd3c553f6b142786adbd6a15ecda7828d1c1",
       "requires": [
         "tp-mod-menu"
       ],
@@ -378,6 +383,11 @@
         }
       ],
       "changes": [
+        {
+          "version": "0.1.6",
+          "cs": "- Na výsledek bitvy (výhra nebo prohra) mod čeká až 24 hodin místo 3.\n- Do logu hry zapisuje, proč se výsledek nepodařilo načíst.",
+          "en": "- The mod now waits up to 24 hours (was 3) for a battle result (win or loss).\n- It writes to the game log why a result could not be loaded."
+        },
         {
           "version": "0.1.5",
           "cs": "- První vydání.",
