@@ -461,14 +461,14 @@
       },
       "author": "Tejren-Production",
       "category": "ui",
-      "version": "0.2.1",
+      "version": "0.2.2",
       "gameVersion": "2.4.2.2",
       "updated": "2026-12-31",
       "modId": "tejren.tp_rusty_tank",
-      "file": "tejren.tp_rusty_tank_0.2.1.wotmod",
-      "url": "https://github.com/chone01/tp-mods/releases/download/tp-rusty-tank-v0.2.1/tejren.tp_rusty_tank_0.2.1.wotmod",
-      "size": 6168037,
-      "sha256": "6194317ac8708b2b5596d852f5054ac8c4894c707aea7e5848acec5a7925fac4",
+      "file": "tejren.tp_rusty_tank_0.2.2.wotmod",
+      "url": "https://github.com/chone01/tp-mods/releases/download/tp-rusty-tank-v0.2.2/tejren.tp_rusty_tank_0.2.2.wotmod",
+      "size": 6168613,
+      "sha256": "f04895dbf210cbf8885ea2551163ac5cd7f3bc6fa93c0787d99675638a922d99",
       "requires": [
         "tp-mod-menu"
       ],
@@ -483,6 +483,11 @@
         }
       ],
       "changes": [
+        {
+          "version": "0.2.2",
+          "cs": "- Pavučiny na tanku už tak snadno nemizí.\n- Jsou o něco výraznější.",
+          "en": "- Cobwebs on the tank no longer disappear so easily.\n- They are a little more visible."
+        },
         {
           "version": "0.2.1",
           "cs": "- Pavučiny se chytají na skutečný povrch tanku a schovají se, když jsou za tankem.\n- Pavučiny a rez v seznamu tanků.\n- Dny se počítají podle kalendáře, u počtu je datum poslední bitvy.",
