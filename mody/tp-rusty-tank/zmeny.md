@@ -1,5 +1,23 @@
 # TP Rusty Tank
 
+## 0.6.2
+
+**Česky**
+- Noví pavouci na pavučinách: lezou, spouštějí se na vlákně a utíkají před kurzorem. Jdou vypnout.
+- Rohy pavučin se chytají na skutečný povrch tanku, takže méně visí ve vzduchu.
+- Pavučiny na předku a zádi, po 30 dnech i z děla až na zem.
+- Dělo zakrývá pavučiny, které jsou za ním.
+- Pavučiny v kolech i u kolových tanků.
+- Zrušené lepení na model tanku a s ním přepínač starého způsobu.
+
+**English**
+- New spiders on the webs: they crawl, drop on a thread and run from the cursor. They can be switched off.
+- Web corners hold on the real surface of the tank, so fewer webs float in the air.
+- Webs on the front and rear, and after 30 days from the gun down to the ground.
+- The gun now hides the webs behind it.
+- Wheel webs on wheeled tanks too.
+- Removed the webs applied to the tank model, along with the switch for the old way.
+
 ## 0.3.0
 
 **Česky**
