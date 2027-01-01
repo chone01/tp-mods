@@ -456,19 +456,19 @@
         "en": "Cobwebs in the garage on tanks you have not played for a long time."
       },
       "description": {
-        "cs": "TP Rusty Tank dá pavučiny na tank v garáži, když jsi na něm dlouho nehrál. Na první pohled vidíš, které tanky zanedbáváš. Po odehrané bitvě pavučiny zmizí.\n\nCo umí:\n- tři stupně: po 7, 14 a 30 dnech bez bitvy (dny si nastavíš)\n- pavučiny na kolech, pásech, korbě, věži a pod hlavní, drží na tanku i při otáčení kamery\n- 16 vzorů pavučin: závěsy, pavučiny v kolech, visící vlákna a chuchvalce\n- kvalita v nastavení: nízká pro slabší PC, střední (v základu) a vysoká\n- pavučiny i v seznamu tanků, po 30 dnech s rzí; po najetí myší počet dní\n- nad tankem nápis, kolik dní jsi na něm nehrál a od kterého data\n- řídí se datem poslední bitvy, které si hra sama pamatuje, takže funguje hned\n- ukázka v nastavení, abys pavučiny viděl na kterémkoli tanku\n\nPavučiny na korbě, věži a dělu se lepí přímo na model tanku, i na 3D styly; v kolech se kreslí přes obraz. Starý způsob jde zapnout v nastavení. Na tanku, na kterém jsi ještě nehrál, pavučiny nejsou. Do hry ani do tanku nic nezapisuje a v bitvě nedělá nic.\n\nNastavení je v TP Mod Menu. Jazyk: v základu angličtina, češtinu zapneš v TP Mod Menu.\n\nVyžaduje TP Mod Menu a OpenWG GameFace.",
-        "en": "TP Rusty Tank puts cobwebs on a tank in the garage when you have not played it for a long time. You see at a glance which tanks you neglect. After a battle the cobwebs are gone.\n\nWhat it does:\n- three stages: after 7, 14 and 30 days without a battle (you can change the days)\n- cobwebs on wheels, tracks, hull, turret and under the gun, they stay on the tank when you turn the camera\n- 16 web patterns: drapes, webs in the wheels, hanging threads and dusty tufts\n- quality setting: low for weaker PCs, medium (default) and high\n- cobwebs in the tank list too, with rust after 30 days; hover to see the days\n- a label above the tank with the number of days since you played it and the date\n- it uses the last battle date the game itself keeps, so it works right away\n- a preview in the settings, so you can see the cobwebs on any tank\n\nWebs on the hull, turret and gun are applied directly to the tank model, 3D styles included; wheel webs are drawn over the picture. The old way can be switched back on in the settings. A tank you have never played has no cobwebs. It writes nothing into the game or the tank and does nothing in battle.\n\nSettings are in TP Mod Menu. Languages: English (default) and Czech, switched in TP Mod Menu.\n\nRequires TP Mod Menu and OpenWG GameFace."
+        "cs": "TP Rusty Tank dá pavučiny na tank v garáži, když jsi na něm dlouho nehrál. Na první pohled vidíš, které tanky zanedbáváš. Po odehrané bitvě pavučiny zmizí.\n\nCo umí:\n- tři stupně: po 7, 14 a 30 dnech bez bitvy (dny si nastavíš)\n- pavučiny na kolech, pásech, korbě, věži, dělu, předku i zádi, rohy se chytají na povrch tanku\n- po 30 dnech pavučiny z děla až na zem\n- pavouci: lezou po pavučinách, spouštějí se na vlákně a před kurzorem utíkají (jdou vypnout)\n- 16 vzorů pavučin: závěsy, pavučiny v kolech, visící vlákna a chuchvalce\n- kvalita v nastavení: nízká pro slabší PC, střední (v základu) a vysoká\n- pavučiny i v seznamu tanků, po 30 dnech s rzí; po najetí myší počet dní\n- nad tankem nápis, kolik dní jsi na něm nehrál a od kterého data\n- řídí se datem poslední bitvy, které si hra sama pamatuje, takže funguje hned\n- ukázka v nastavení, abys pavučiny viděl na kterémkoli tanku\n\nPavučiny se kreslí přes obraz podle tvaru tanku, takže ozdoby a části 3D stylů můžou procházet skrz ně. Na tanku, na kterém jsi ještě nehrál, pavučiny nejsou. Do hry ani do tanku nic nezapisuje a v bitvě nedělá nic.\n\nNastavení je v TP Mod Menu. Jazyk: v základu angličtina, češtinu zapneš v TP Mod Menu.\n\nVyžaduje TP Mod Menu a OpenWG GameFace.",
+        "en": "TP Rusty Tank puts cobwebs on a tank in the garage when you have not played it for a long time. You see at a glance which tanks you neglect. After a battle the cobwebs are gone.\n\nWhat it does:\n- three stages: after 7, 14 and 30 days without a battle (you can change the days)\n- cobwebs on wheels, tracks, hull, turret, gun, front and rear, their corners hold on the tank surface\n- after 30 days webs hang from the gun down to the ground\n- spiders: they crawl on the webs, drop on a thread and run from the cursor (can be switched off)\n- 16 web patterns: drapes, webs in the wheels, hanging threads and dusty tufts\n- quality setting: low for weaker PCs, medium (default) and high\n- cobwebs in the tank list too, with rust after 30 days; hover to see the days\n- a label above the tank with the number of days since you played it and the date\n- it uses the last battle date the game itself keeps, so it works right away\n- a preview in the settings, so you can see the cobwebs on any tank\n\nWebs are drawn over the picture following the shape of the tank, so decorations and parts of 3D styles may poke through them. A tank you have never played has no cobwebs. It writes nothing into the game or the tank and does nothing in battle.\n\nSettings are in TP Mod Menu. Languages: English (default) and Czech, switched in TP Mod Menu.\n\nRequires TP Mod Menu and OpenWG GameFace."
       },
       "author": "Tejren-Production",
       "category": "ui",
-      "version": "0.3.0",
+      "version": "0.6.2",
       "gameVersion": "2.4.2.2",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "modId": "tejren.tp_rusty_tank",
-      "file": "tejren.tp_rusty_tank_0.3.0.wotmod",
-      "url": "https://github.com/chone01/tp-mods/releases/download/tp-rusty-tank-v0.3.0/tejren.tp_rusty_tank_0.3.0.wotmod",
-      "size": 8276463,
-      "sha256": "84fa198c4749b06ba6d52a6a3e046c23ca1147f0b3a1cac53353391b35c80d30",
+      "file": "tejren.tp_rusty_tank_0.6.2.wotmod",
+      "url": "https://github.com/chone01/tp-mods/releases/download/tp-rusty-tank-v0.6.2/tejren.tp_rusty_tank_0.6.2.wotmod",
+      "size": 4697032,
+      "sha256": "c615b3a29454c5a92fe494631c108f4296b65c4f8dd4b309d07ac8bdf5e27ca8",
       "requires": [
         "tp-mod-menu"
       ],
@@ -483,6 +483,11 @@
         }
       ],
       "changes": [
+        {
+          "version": "0.6.2",
+          "cs": "- Noví pavouci na pavučinách: lezou, spouštějí se na vlákně a utíkají před kurzorem. Jdou vypnout.\n- Rohy pavučin se chytají na skutečný povrch tanku, takže méně visí ve vzduchu.\n- Pavučiny na předku a zádi, po 30 dnech i z děla až na zem.\n- Dělo zakrývá pavučiny, které jsou za ním.\n- Pavučiny v kolech i u kolových tanků.\n- Zrušené lepení na model tanku a s ním přepínač starého způsobu.",
+          "en": "- New spiders on the webs: they crawl, drop on a thread and run from the cursor. They can be switched off.\n- Web corners hold on the real surface of the tank, so fewer webs float in the air.\n- Webs on the front and rear, and after 30 days from the gun down to the ground.\n- The gun now hides the webs behind it.\n- Wheel webs on wheeled tanks too.\n- Removed the webs applied to the tank model, along with the switch for the old way."
+        },
         {
           "version": "0.3.0",
           "cs": "- Pavučiny se nově lepí přímo na model tanku, takže drží i na 3D stylech.\n- V nastavení jde přepnout zpátky na starý způsob.",
